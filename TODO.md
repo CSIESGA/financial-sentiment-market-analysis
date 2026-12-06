@@ -128,3 +128,13 @@ Final verification: 56/56 automated tests passed in 11.234 s; four notebook code
 Phase 8 regression rerun after test-package rename: all 56 original tests passed in 19.039 s (results/phase8_regression_log.txt). Eight new HTTP integration tests subsequently passed in the user environment. PDF re-read pending: pypdf unavailable and installation failed.
 
 Final Phase 8 acceptance (2026-12-06): user-run full suite 64/64 passed in 35.573 s; all eight HTTP integration tests passed, including real A/B/C/D inference, probability validation, missing artifacts, private paths and static assets. Uvicorn startup and dashboard/API docs requests returned HTTP 200 in the user terminal. Agent browser observed populated dashboard, switched external/internal metrics (n=400/726), switched market horizon 3D to 5D (99 valid, 301 censored, 66 events), and clicked Analyze news; all four live result cards rendered positive with matching probabilities. Browser first load was slower (A/B/C/D 5.81/24.32/2.95/2.58 s); warm before interview. User-test first/repeat inference ms A 7.82/6.21, B 55.99/50.87, C 234.92/233.00, D 235.63/229.83. FutureWarning for MiniLM embedding dimension rename is nonfatal; favicon 404 is cosmetic. PDF re-read remains unverified because extraction dependency unavailable. No change to model research artifacts.
+
+## Phase 9 report (2026-12-06)
+- [x] Re-read original interview PDF and map requirements.
+- [x] Verify aggregate metrics; produce editable English slides and PDF.
+- [x] Generate Chinese script, interview Q&A, demo and evidence mapping.
+- [x] Organize genuine dashboard screenshots (overview, analyzer input, D/3D adjusted).
+- [x] Validate exported page counts, native charts, package integrity, link and rendered slide montage.
+- [ ] Optional: capture actual all-model prediction cards and separate external performance chart.
+- [ ] User review PDF, rehearse, confirm repository access for interviewers and submit manually.
+- [ ] Future research: validated human labels and prospective stock-return forecasting; current study is exploratory only.

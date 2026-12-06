@@ -62,3 +62,11 @@ Thumbs.db
 /results/external/private/
 /results/market/private/
 /results/market/figures/score_scatter.png
+
+# Report build intermediates (keep deliverables and generator)
+/report/source/render/
+/report/source/lo-profile/
+/report/source/montage.png
+/report/source/test.mjs
+/report/source/test.pptx*
+/report/*.inspect.ndjson
