@@ -69,3 +69,11 @@
 
 
 Final verification: 20/20 tests passed (9.953 s), including actual frozen encoder and inference reload; Notebook executed with all three code cells and plotted outputs.
+
+## Phase 4 checkpoint
+- [x] Model C modular code, fixed split audit, allowlisted Colab input ZIP, notebooks.
+- [x] CPU regression and tiny-model forward/backward/padding/reload tests (25 passed).
+- [x] Primary loss approved: balanced class-weighted cross-entropy.
+- [x] Execute real GPU benchmark and full fine-tuning within budget.
+- [x] Return best checkpoint and executed Colab notebook; verify hashes, evaluate locked test, compare A/B/C, execute local analysis notebook.
+- [ ] User code review and Git commit.

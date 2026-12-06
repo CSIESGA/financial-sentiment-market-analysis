@@ -41,3 +41,6 @@
 ## Phase 3 decisions (2026-12-06)
 - Model B: frozen all-MiniLM-L6-v2, model-defined masked mean pooling, L2 normalization, CPU single thread, batch 32. Cache keyed by split SHA-256, immutable model revision and encoding settings.
 - Six LR candidates only; train-only fitting and validation macro-F1, deterministic first tie. Save classifier and metadata before test feature extraction/evaluation. Exploratory PCA fit on train only.
+
+## Phase 4 decisions (2026-12-06; GPU and test completed)
+- Model C uses BERT full fine-tuning, validation-only checkpoint selection, immutable resolved revision, one candidate, and a benchmark-based wall-clock budget. Primary loss: balanced class-weighted cross-entropy, explicitly approved by user. Test and raw texts stay local; the Colab package contains only train/validation and the fixed manifest.
