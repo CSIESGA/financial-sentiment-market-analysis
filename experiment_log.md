@@ -161,3 +161,30 @@ User approved Windows native development with `.venv` (WSL not required), minima
 Executed `python -m src.preprocessing` using `.venv`. Removed 6 duplicates and 4 conflicts; retained 4836 (positive 1361, neutral 2871, negative 604). Train 3385 (953/2009/423), validation 725 (204/431/90), test 726 (204/431/91), in positive/neutral/negative order. No normalized group or row ID overlap; raw SHA-256 unchanged. CSV output hashes and seed recorded in results/preprocessing_summary.json. Full source-row audit in ignored split_manifest.csv.
 
 Executed `python -m unittest discover -s tests -v`: 9 tests passed, including byte-identical regeneration, preservation, class ratio, conflict removal and deliberate overlap rejection. Near-duplicate paraphrases not ruled out; no model fitted. No Git add/commit/push executed.
+
+
+## 2026-12-06 Phase 2 — Model A executed
+
+Reviewed project docs, all PDF pages, Phase 1 code and outputs. Nine regression tests passed before and after hybrid modular refactor; EDA outputs preserved, fixed split hashes unchanged. Added LF .gitattributes, protected row-level outputs. No new data split or Git writes.
+
+Design: lexical tokenizer (casefold, financial numbers/punctuation, negation retained), smoothed TF-IDF, L2 normalization, multinomial lbfgs LR with L2 penalty. E00 training majority; E01/E02 C=1 and no weighting; E03 full 12-combination factorial grid. All fits train-only, select max validation macro-F1, ties first deterministic grid order; no validation refit. Lock/save before parsing test. One CPU thread for fitting and latency. Python 3.13.2, sklearn 1.6.1, joblib 1.4.2.
+
+| ngram | C | weight | Val macro-F1 | Val accuracy | Val negative recall |
+|---|---:|---|---:|---:|---:|
+| [1, 1] | 0.1 | None | 0.4063 | 0.6593 | 0.0556 |
+| [1, 1] | 0.1 | balanced | 0.6316 | 0.7131 | 0.5222 |
+| [1, 1] | 1 | None | 0.6495 | 0.7586 | 0.3444 |
+| [1, 1] | 1 | balanced | 0.7046 | 0.7586 | 0.6222 |
+| [1, 1] | 10 | None | 0.6821 | 0.7614 | 0.4556 |
+| [1, 1] | 10 | balanced | 0.7050 | 0.7614 | 0.5667 |
+| [1, 2] | 0.1 | None | 0.3719 | 0.6441 | 0.0333 |
+| [1, 2] | 0.1 | balanced | 0.6418 | 0.7255 | 0.5222 |
+| [1, 2] | 1 | None | 0.6180 | 0.7434 | 0.3000 |
+| [1, 2] | 1 | balanced | 0.7032 | 0.7655 | 0.5444 |
+| [1, 2] | 10 | None | 0.6977 | 0.7766 | 0.4444 |
+| [1, 2] | 10 | balanced | 0.7268 | 0.7821 | 0.5667 |
+
+E00 validation macro-F1 0.2486; test 0.2483. Best (1,2), C=10, balanced: validation 0.7268; test accuracy 0.7617, macro-F1 0.7293, weighted-F1 0.7614. Test confusion rows negative/neutral/positive: [[61, 15, 15], [11, 359, 61], [7, 64, 133]]. Negative recall 0.6703. 173 errors; 125 between neutral and positive. High-confidence errors include implicit commercial benefits, uncertainty and mixed profit comparisons. Bigram alone hurts at default C; at C=10 balanced improves. Balanced improves negative recall across six matched pairs. Coefficients are associations, not causal effects. No test-based retuning.
+Selected training 1.449s; pipeline 1207815 bytes; warm single-item CPU median 0.958ms, p95 1.428ms (726 samples; excludes loading/I/O). Timing machine-specific. Probabilities uncalibrated; possible near-duplicate paraphrases and external domain shift.
+
+Executed python -m src.model_a.train, python -m src.utils.run_notebook notebooks/02_model_a.ipynb, python -m unittest discover -s tests -v (14 passed). Aggregate summary and notebook with plots tracked; pipeline/metadata and private row-level CSV ignored. Next: Model B, no implementation yet.

@@ -1,8 +1,8 @@
 import hashlib, json, tempfile, unittest
 from pathlib import Path
 import pandas as pd
-from src.preprocessing import clean_and_split, run, validate
-from src.data_utils import read_raw
+from src.data.preprocessing import clean_and_split, run, validate
+from src.data.data_utils import read_raw
 
 class PreprocessingTests(unittest.TestCase):
     @classmethod

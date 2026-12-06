@@ -16,32 +16,7 @@ fiisual Data Scientist Intern 第二輪面試研究專案。目標：訓練並�
 
 ## 專案架構
 
-目前實際存在：
-
-```text
-data/raw/all-data.csv
-Data Scientist Intern 2nd Round 1.pdf
-AGENTS.md
-README.md
-experiment_log.md
-TODO.md
-```
-
-規劃新增（尚未實作）：
-
-```text
-data/processed/     # 清理與固定切分
-notebooks/         # EDA、模型與市場分析
-src/               # 可重用資料處理、訓練、評估、推論
-models/            # 模型產物與 tokenizer
-results/           # 指標、圖表及預測結果
-backend/           # FastAPI
-frontend/          # HTML/CSS/JavaScript
-tests/             # 驗證流程
-requirements.txt   # 環境依賴
-```
-
-資料流：CSV → EDA → 清理與固定切分 → A/B/C/D 比較 → Yahoo Finance 外部評估與市場分析 → FastAPI JSON API → 本地前端。
+See Phase 2 below for the implemented hybrid modular architecture. Data flow: fixed CSV splits → Model A → aggregate evaluation → future models and market research → FastAPI demo.
 
 ## 資料與評估
 
@@ -70,12 +45,12 @@ requirements.txt   # 環境依賴
 
 ```powershell
 python -m venv --system-site-packages .venv
-.\.venv\Scripts\python.exe src/run_notebook.py notebooks/01_eda.ipynb
+.\.venv\Scripts\python.exe -m src.utils.run_notebook notebooks/01_eda.ipynb
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
 - On a network-enabled environment, use an isolated venv and `python -m pip install -r requirements-notebook.txt`, then run `jupyter lab` or `jupyter nbconvert --execute --to notebook --inplace notebooks/01_eda.ipynb`.
-- Notebook has five executed code cells and seven figures. `src/data_utils.py` handles strict CSV reading, stable IDs and conservative text grouping; `results/eda_summary.json` contains aggregate audit results only.
+- Notebook has five executed code cells and seven figures. `src/data/data_utils.py` handles strict CSV reading, stable IDs and conservative text grouping; `results/eda_summary.json` contains aggregate audit results only.
 - 4,846 rows; 6 extra exact same-label records; 2 conflicting text groups (4 rows); no blank or missing values. Raw SHA-256 unchanged. Four audit tests passed.
 - Preprocessing policy approved and implemented in Phase 1B below. No training performed.
 
@@ -84,8 +59,36 @@ python -m venv --system-site-packages .venv
 Native Windows + PowerShell + `.venv` is the selected local environment (no WSL required). Colab remains the GPU option. Existing venv uses system packages due to network restrictions.
 
 ```powershell
-.\.venv\Scripts\python.exe -m src.preprocessing
+.\.venv\Scripts\python.exe -m src.data.preprocessing
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-`src/preprocessing.py` applies minimal whitespace cleaning, removes 6 duplicate rows and excludes 4 conflicting rows. Fixed stratified split seed 42: train 3385, validation 725, test 726. `data/processed/` contains three UTF-8 CSVs and `split_manifest.csv` (all 4846 source rows with status and split). All data files remain ignored by Git. `results/preprocessing_summary.json` contains aggregate counts and output SHA-256 hashes. Nine tests passed, including deterministic regeneration, class proportions and normalized text disjointness. Near-duplicate paraphrases are not ruled out. Next: Model A.
+`src/data/preprocessing.py` applies minimal whitespace cleaning, removes 6 duplicate rows and excludes 4 conflicting rows. Fixed stratified split seed 42: train 3385, validation 725, test 726. `data/processed/` contains three UTF-8 CSVs and `split_manifest.csv` (all 4846 source rows with status and split). All data files remain ignored by Git. `results/preprocessing_summary.json` contains aggregate counts and output SHA-256 hashes. Nine tests passed, including deterministic regeneration, class proportions and normalized text disjointness. Near-duplicate paraphrases are not ruled out. Model A completed in Phase 2 below.
+
+## Phase 2: Model A complete
+
+Run from repository root in PowerShell (existing Windows .venv):
+```powershell
+.\.venv\Scripts\python.exe -m src.model_a.train
+.\.venv\Scripts\python.exe -m src.utils.run_notebook notebooks/02_model_a.ipynb
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+The training command verifies the fixed Phase 1 hashes, fits 12 candidate pipelines on train only, selects by validation macro-F1, saves the locked model and evaluates test. Notebook displays saved results without retraining. Do not repeatedly tune based on test results.
+
+```text
+src/
+  data/          data_utils.py, preprocessing.py
+  model_a/       features.py, train.py, inference.py
+  evaluation/    metrics.py, visualization.py, error_analysis.py
+  utils/         run_notebook.py
+tests/
+  data/          Phase 1 regression tests
+  model_a/       Model A tests
+notebooks/       01_eda.ipynb, 02_model_a.ipynb
+models/model_a/  pipeline.joblib, metadata.json (ignored)
+results/model_a/ summary.json, private/test_predictions.csv (private ignored)
+```
+
+Selected model: (1,2), C=10, balanced. Validation Macro-F1 0.7268; test accuracy 0.7617, Macro-F1 0.7293, weighted-F1 0.7614. Majority test Macro-F1 0.2483. Coefficients and aggregate metrics are in summary.json; row-level predictions remain local. Use `from src.model_a.inference import ModelA; ModelA().predict(text)` for label and three named probabilities. Load only trusted local joblib files.
+
+All 14 tests passed, including nine Phase 1 regression tests and train-only vocabulary/IDF verification. Notebook uses the existing IPython offline runner; no Jupyter package installation needed. Next: Model B, same split and metric. The evaluation protocol uses train-only fitting and validation selection; do not use Model A test observations to tune other candidates.

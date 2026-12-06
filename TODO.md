@@ -19,7 +19,7 @@
 - [x] 更新四份 md，提供架構解說、實際結果與 commit message 建議。
 
 ## 後續階段
-- [ ] Model A：majority baseline、TF-IDF + LR、validation 調參。
+- [x] Model A：majority baseline、TF-IDF + LR、validation 調參。
 - [ ] Model B：Frozen SBERT/MiniLM + LR。
 - [ ] Model C：BERT fine-tuning。
 - [ ] Model D：現成 FinBERT 推論與標籤對齊。
@@ -50,4 +50,11 @@
 - [x] Preprocessing pipeline, CSV splits, full manifest and aggregate summary generated.
 - [x] Nine tests passed; raw integrity and reproducibility verified.
 - [x] All four Markdown documents synchronized.
-- [ ] Next session: Model A baseline and validation tuning; keep test untouched.
+- [x] Model A baseline and validation tuning; test evaluated only after selection.
+
+## Phase 2 complete
+- [x] Hybrid modular architecture and LF attributes.
+- [x] E00/E01/E02/E03, fixed split, 12 candidate validation results.
+- [x] Locked test evaluation, coefficients, errors, latency and model artifacts.
+- [x] Executed Notebook and 14 regression/model tests.
+- [ ] Phase 3: Model B frozen sentence encoder + LR on the same splits.

@@ -32,3 +32,8 @@
 - Use native Windows and PowerShell with a project `.venv` for local development; WSL is not required. Colab GPU remains the option for Model C/E.
 - Minimal cleaning: normalize whitespace only in model input; preserve case, punctuation, numbers and negation. Group by NFC, whitespace and casefold for duplicate detection. Keep earliest same-label duplicate; exclude every row of conflicting groups.
 - Fixed stratified 70/15/15 split, seed 42; retain row IDs and manifest.
+
+## Phase 2 decisions (2026-12-06)
+- Hybrid modular architecture: src/data, src/model_a, src/evaluation, src/utils. Use module entry points; no premature model packages.
+- Train-only fitting including TF-IDF; select by validation macro-F1 and retain the fitted train-only model. Do not tune based on test. Keep per-row predictions in ignored private directories; publish aggregate outputs only.
+- Model A lexical tokenization casefolds while preserving numbers, punctuation and negation. Fixed 12-candidate grid; ties choose first candidate in fixed enumeration.

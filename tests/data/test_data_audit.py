@@ -1,6 +1,6 @@
 import unittest, hashlib, json
 from pathlib import Path
-from src.data_utils import read_raw, normalize, tokens
+from src.data.data_utils import read_raw, normalize, tokens
 
 class DataAuditTests(unittest.TestCase):
     def test_raw_integrity(self):

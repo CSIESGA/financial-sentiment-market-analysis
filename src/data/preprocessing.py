@@ -5,9 +5,9 @@ import json
 from pathlib import Path
 import pandas as pd
 from sklearn.model_selection import train_test_split
-from src.data_utils import read_raw, normalize
+from src.data.data_utils import read_raw, normalize
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 SEED = 42
 LABELS = {'negative', 'neutral', 'positive'}
 

@@ -51,3 +51,5 @@ kaggle.json
 .idea/
 .DS_Store
 Thumbs.db
+# Private per-row evaluation artifacts
+/results/model_a/private/
