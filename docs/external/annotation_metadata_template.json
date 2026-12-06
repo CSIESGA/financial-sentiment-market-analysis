@@ -1,0 +1,8 @@
+{
+  "provider": "OpenAI",
+  "model": "replace with displayed model name",
+  "annotation_date": "YYYY-MM-DD",
+  "temperature": "unknown",
+  "seed": "unknown",
+  "retry_log": []
+}

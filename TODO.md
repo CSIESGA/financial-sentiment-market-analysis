@@ -84,6 +84,26 @@ Final verification: 20/20 tests passed (9.953 s), including actual frozen encode
 - [x] Fixed data and A/B/C prediction alignment; 29 passed, 5 skipped.
 - [x] Download real snapshot (user PowerShell).
 - [x] Run real integration tests and reference evaluation, execute notebook with actual metrics (34/34 tests passed).
-- [ ] Obtain verified PhraseBank corpus if available; compute overlap (not training membership).
+- [x] PhraseBank overlap investigation canceled by user; no measured overlap.
 - [ ] Review final results before committing.
-- [ ] Phase 6 independent external evaluation design approval (not implemented).
+- [x] Phase 6 independent external evaluation design approved.
+
+## Phase 6A/B
+- [x] Research design approved.
+- [x] Candidate import, validation, fixed sampling, prompt, annotation batching and human review workflow.
+- [ ] Collect authorized real pilot candidates and execute pilot freeze/export.
+- [ ] ChatGPT pilot annotation and independent human review; approve final guideline.
+- [ ] Collect and freeze 400 formal headlines, annotate and adjudicate.
+- [ ] Phase 6C: evaluate locked models, statistical and sensitivity analyses.
+
+- [x] Run 42 regression and external workflow tests; execute pending-data notebook.
+
+Phase 6 Yahoo Finance update: user selected yfinance instead of Finnhub for the specified source. User-run yfinance 1.8.0 probe on 2026-12-06 returned 50/50 dated recent records each for AAPL/NVDA/JPM (150 raw, not deduplicated). Agent environment DNS failed. Added yahoo_collection.py with explicit permission gate and private snapshot/manifest output; two offline tests passed. Live bulk collection and rights confirmation pending.
+
+Yahoo v1 actual collection: 40/40 snapshot hashes verified; 2000 raw, 1605 metadata/date eligible, 1400 distinct exact headlines; FNB 6 and OVV 7 before further dedup. Pilot: seed-42 candidate review pool 60 from high-availability tickers; 30 manually headline-screened records and provisional distinct event groups, no model predictions or labels. Frozen pilot-v1 and exported annotation batch. Formal 400 quota pending; no external scores.
+
+Deadline revision approved by user: omit human verification, adjudication and kappa; ChatGPT-generated reference only. Frozen formal-v1 400 headlines, 50 per sector, 40 tickers with uneven within-sector quota based on availability; lexical relevance and lexical event proxy, not manually verified. Pilot excluded by exact normalized headline and URL, post-freeze lexical near-duplicate audit found zero at 0.92. Formal prompt v1 reused without human quality validation. Evaluation code prepared, real metrics pending.
+
+Phase 6 actual evaluation complete: user supplied all 400 labels, validated exact IDs; positive/neutral/negative 152/152/96; ambiguous 231. A/B/C/D macro-F1 .365021/.573725/.562872/.598126; accuracy .4575/.5725/.5875/.615. D-C paired bootstrap CI [-.00857,.07988], exact McNemar p=.18485. No human validation, event dependency not resolved, no calibration training; no historical scores modified. See results/external/summary.json.
+
+44/44 tests passed (7.908s). Added pairwise Holm-adjusted McNemar, calibration diagnostics and 50 all-model disagreements. Human verification canceled; cluster-aware inference and semantic event audit omitted. Reproduce: python -m src.external.fast_import; python -m src.external.fast_evaluate; python -m src.external.fast_analysis.

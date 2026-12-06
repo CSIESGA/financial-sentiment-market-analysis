@@ -47,3 +47,10 @@
 
 ## Phase 5 decisions (2026-12-06)
 - Model D: ProsusAI/finbert, safetensors only, immutable revision, CPU one thread, fixed max length 512 before evaluation. No extra training or selection. D results are reference-only; public model card confirms Financial PhraseBank training, exact checkpoint membership unknown.
+
+## Phase 6 decisions (2026-12-06)
+- Approved: 400 formal headlines, 30 independent pilot, single ChatGPT annotator, 60 random human reviews plus all ambiguous cases; pilot all human-reviewed. Eight sectors/40 tickers, seed 42; no model-based sampling. Yahoo preferred, authorized alternatives only. PhraseBank overlap audit canceled. No formal evaluations before labels and prompt locked.
+
+Phase 6 Yahoo Finance update: user selected yfinance instead of Finnhub for the specified source. User-run yfinance 1.8.0 probe on 2026-12-06 returned 50/50 dated recent records each for AAPL/NVDA/JPM (150 raw, not deduplicated). Agent environment DNS failed. Added yahoo_collection.py with explicit permission gate and private snapshot/manifest output; two offline tests passed. Live bulk collection and rights confirmation pending.
+
+Deadline revision approved by user: omit human verification, adjudication and kappa; ChatGPT-generated reference only. Frozen formal-v1 400 headlines, 50 per sector, 40 tickers with uneven within-sector quota based on availability; lexical relevance and lexical event proxy, not manually verified. Pilot excluded by exact normalized headline and URL, post-freeze lexical near-duplicate audit found zero at 0.92. Formal prompt v1 reused without human quality validation. Evaluation code prepared, real metrics pending.

@@ -120,8 +120,23 @@ Epoch 3 selected, Tesla T4, 83.91 s GPU phase; test accuracy 0.8471, macro-F1 0.
 - Download on network-enabled PowerShell: ` .\.venv\Scripts\python.exe -m src.model_d.model ` (immutable revision, safetensors only, SHA-256 receipt under ignored models/model_d).
 - Then run ` .\.venv\Scripts\python.exe -m src.model_d.analysis ` and ` .\.venv\Scripts\python.exe -m src.utils.run_notebook notebooks/05_model_d.ipynb `.
 - D is reference-only due to Financial PhraseBank contamination risk. No training; fixed maximum length 512, CPU single thread, 10 warmups, same 726 rows.
-- Optional verified PhraseBank corpus audit: ` .\.venv\Scripts\python.exe -m src.model_d.overlap data/external/Sentences_50Agree.txt --source "original release URL" `. Corpus matches do not prove training membership.
+- Historical optional method (canceled in Phase 6): ` .\.venv\Scripts\python.exe -m src.model_d.overlap data/external/Sentences_50Agree.txt --source "original release URL" `. Corpus matches do not prove training membership.
 - Pending actual checkpoint, metrics and integration tests. 29 passed / 5 skipped in initial 34-test suite. See experiment log.
 
 ## Phase 5 actual reference evaluation
-Revision 0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031; verified all local file hashes. BERT architecture 109484547 parameters, 438203128 bytes. Test macro-F1 0.892972, accuracy 0.899449, weighted-F1 0.900228, negative recall 0.967033. Reference only, not ranked with A/B/C. CPU median/mean/P95 87.715/92.933/136.426 ms; loading including integrity 4.797 s; 10.760 items/s. 34/34 tests passed after extracting shared data integrity and paired comparison helpers; executed notebook and saved test log. Original PhraseBank ZIP still pending user download; no actual membership claim.
+Revision 0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031; verified all local file hashes. BERT architecture 109484547 parameters, 438203128 bytes. Test macro-F1 0.892972, accuracy 0.899449, weighted-F1 0.900228, negative recall 0.967033. Reference only, not ranked with A/B/C. CPU median/mean/P95 87.715/92.933/136.426 ms; loading including integrity 4.797 s; 10.760 items/s. 34/34 tests passed after extracting shared data integrity and paired comparison helpers; executed notebook and saved test log. Original PhraseBank audit canceled by user; no actual membership claim.
+
+## Phase 6A/B checkpoint
+Approved single-LLM design: 400 formal, 30 pilot, 60 independent random human reviews plus ambiguous reviews. See docs/external/pilot_workflow.md for collection, batching, import and blind review instructions. Candidate templates under ignored data/external/raw. Real collection and human labels pending; no external metrics. PhraseBank corpus audit canceled by user.
+
+Checkpoint tests: 42/42 passed; notebook executed in pending-data mode. See results/external/summary.json.
+
+Phase 6 Yahoo Finance update: user selected yfinance instead of Finnhub for the specified source. User-run yfinance 1.8.0 probe on 2026-12-06 returned 50/50 dated recent records each for AAPL/NVDA/JPM (150 raw, not deduplicated). Agent environment DNS failed. Added yahoo_collection.py with explicit permission gate and private snapshot/manifest output; two offline tests passed. Live bulk collection and rights confirmation pending.
+
+Yahoo v1 actual collection: 40/40 snapshot hashes verified; 2000 raw, 1605 metadata/date eligible, 1400 distinct exact headlines; FNB 6 and OVV 7 before further dedup. Pilot: seed-42 candidate review pool 60 from high-availability tickers; 30 manually headline-screened records and provisional distinct event groups, no model predictions or labels. Frozen pilot-v1 and exported annotation batch. Formal 400 quota pending; no external scores.
+
+Deadline revision approved by user: omit human verification, adjudication and kappa; ChatGPT-generated reference only. Frozen formal-v1 400 headlines, 50 per sector, 40 tickers with uneven within-sector quota based on availability; lexical relevance and lexical event proxy, not manually verified. Pilot excluded by exact normalized headline and URL, post-freeze lexical near-duplicate audit found zero at 0.92. Formal prompt v1 reused without human quality validation. Evaluation code prepared, real metrics pending.
+
+Phase 6 actual evaluation complete: user supplied all 400 labels, validated exact IDs; positive/neutral/negative 152/152/96; ambiguous 231. A/B/C/D macro-F1 .365021/.573725/.562872/.598126; accuracy .4575/.5725/.5875/.615. D-C paired bootstrap CI [-.00857,.07988], exact McNemar p=.18485. No human validation, event dependency not resolved, no calibration training; no historical scores modified. See results/external/summary.json.
+
+44/44 tests passed (7.908s). Added pairwise Holm-adjusted McNemar, calibration diagnostics and 50 all-model disagreements. Human verification canceled; cluster-aware inference and semantic event audit omitted. Reproduce: python -m src.external.fast_import; python -m src.external.fast_evaluate; python -m src.external.fast_analysis.

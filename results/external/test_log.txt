@@ -1,0 +1,42 @@
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2118.29it/s]
+C:\Users\黃翊峰\Desktop\financial-sentiment-market-analysis\src\model_b\encoder.py:41: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  if self.model.get_sentence_embedding_dimension() != DIM:
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2113.67it/s]
+C:\Users\黃翊峰\Desktop\financial-sentiment-market-analysis\src\model_b\encoder.py:41: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  if self.model.get_sentence_embedding_dimension() != DIM:
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 269.02it/s]
+
+Loading weights:   0%|          | 0/25 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 25/25 [00:00<00:00, 9258.13it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  12%|█▏        | 25/201 [00:00<00:00, 242.07it/s]
+Loading weights:  34%|███▍      | 68/201 [00:00<00:00, 346.55it/s]
+Loading weights:  51%|█████     | 103/201 [00:00<00:00, 334.29it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 626.10it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 27/201 [00:00<00:00, 269.16it/s]
+Loading weights:  27%|██▋       | 54/201 [00:00<00:00, 244.62it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 643.36it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  18%|█▊        | 36/201 [00:00<00:00, 354.78it/s]
+Loading weights:  36%|███▌      | 72/201 [00:00<00:00, 292.53it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 665.38it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  17%|█▋        | 35/201 [00:00<00:00, 345.13it/s]
+Loading weights:  38%|███▊      | 77/201 [00:00<00:00, 383.65it/s]
+Loading weights:  58%|█████▊    | 116/201 [00:00<00:00, 370.15it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 630.96it/s]
+----------------------------------------------------------------------
+Ran 42 tests in 7.856s
+
+OK
