@@ -1,0 +1,4 @@
+# Install in existing venv; versions recorded at actual execution.
+torch
+transformers
+sentence-transformers

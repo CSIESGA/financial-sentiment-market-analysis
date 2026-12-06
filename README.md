@@ -92,3 +92,18 @@ results/model_a/ summary.json, private/test_predictions.csv (private ignored)
 Selected model: (1,2), C=10, balanced. Validation Macro-F1 0.7268; test accuracy 0.7617, Macro-F1 0.7293, weighted-F1 0.7614. Majority test Macro-F1 0.2483. Coefficients and aggregate metrics are in summary.json; row-level predictions remain local. Use `from src.model_a.inference import ModelA; ModelA().predict(text)` for label and three named probabilities. Load only trusted local joblib files.
 
 All 14 tests passed, including nine Phase 1 regression tests and train-only vocabulary/IDF verification. Notebook uses the existing IPython offline runner; no Jupyter package installation needed. Next: Model B, same split and metric. The evaluation protocol uses train-only fitting and validation selection; do not use Model A test observations to tune other candidates.
+
+## Phase 3: Model B complete (2026-12-06)
+Added src/model_b (encoder, features, train, inference, analysis), tests/model_b and notebooks/03_model_b.ipynb. Model weights/cache in ignored models/model_b; private paired cases and neighbors in results/model_b/private.
+Install dependencies on a network-enabled Windows terminal in the existing venv, then run:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-model-b.txt
+.\.venv\Scripts\python.exe -m src.model_b.train
+.\.venv\Scripts\python.exe -m src.utils.run_notebook notebooks/03_model_b.ipynb
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+Python 3.13.2; torch 2.15.0+cpu, transformers 5.26.0, sentence-transformers 6.3.0. The user installed packages and downloaded the snapshot; the agent adapted pooling configuration compatibility. All three embedding caches generated; revision 1110a243fdf4706b3f48f1d95db1a4f5529b4d41. Selected C=1, balanced; validation macro-F1 0.7399, test macro-F1 0.7265, accuracy 0.7342, weighted-F1 0.7375, negative recall 0.9011. See results/model_b/summary.json, pca.png, norms.png and executed notebook. The model includes its own Normalize module, so norms before explicit L2 already approximate one. No test-driven tuning. Model A/B paired counts 451 both correct, 102 A only, 82 B only, 91 neither; exact McNemar p=0.1611. Private cases and cache remain ignored.
+
+Final verification: 20/20 tests passed (9.953 s), including actual frozen encoder and inference reload; Notebook executed with all three code cells and plotted outputs.

@@ -20,7 +20,7 @@
 
 ## 後續階段
 - [x] Model A：majority baseline、TF-IDF + LR、validation 調參。
-- [ ] Model B：Frozen SBERT/MiniLM + LR。
+- [x] Model B：Frozen SBERT/MiniLM + LR。
 - [ ] Model C：BERT fine-tuning。
 - [ ] Model D：現成 FinBERT 推論與標籤對齊。
 - [ ] 模型整合評估、錯誤分析及獨立 Yahoo Finance 標註集評估。
@@ -57,4 +57,15 @@
 - [x] E00/E01/E02/E03, fixed split, 12 candidate validation results.
 - [x] Locked test evaluation, coefficients, errors, latency and model artifacts.
 - [x] Executed Notebook and 14 regression/model tests.
-- [ ] Phase 3: Model B frozen sentence encoder + LR on the same splits.
+- [x] Phase 3: Model B frozen sentence encoder + LR on the same splits.
+
+## Phase 3 checkpoint
+- [x] Implement frozen encoder, cache, classifier selection, private paired analysis and notebook.
+- [x] Fixed data integrity and 19 runnable tests passed.
+- [x] Install actual torch/transformers/sentence-transformers and download immutable encoder revision.
+- [x] Real encoder integration, training, saved artifact reload, paired comparison and executed notebook.
+- [ ] Review actual results before commit or Phase 4.
+
+
+
+Final verification: 20/20 tests passed (9.953 s), including actual frozen encoder and inference reload; Notebook executed with all three code cells and plotted outputs.

@@ -188,3 +188,24 @@ E00 validation macro-F1 0.2486; test 0.2483. Best (1,2), C=10, balanced: validat
 Selected training 1.449s; pipeline 1207815 bytes; warm single-item CPU median 0.958ms, p95 1.428ms (726 samples; excludes loading/I/O). Timing machine-specific. Probabilities uncalibrated; possible near-duplicate paraphrases and external domain shift.
 
 Executed python -m src.model_a.train, python -m src.utils.run_notebook notebooks/02_model_a.ipynb, python -m unittest discover -s tests -v (14 passed). Aggregate summary and notebook with plots tracked; pipeline/metadata and private row-level CSV ignored. Next: Model B, no implementation yet.
+
+## 2026-12-06 Phase 3 checkpoint (blocked)
+Frozen MiniLM, L2-normalized embeddings, CPU one thread, batch 32, six LR settings. B01 is grid index 2 (C=1, None), no duplicate fitting. Fixed hashes, raw source row/text/label alignment, manifest and group disjointness passed; existing 14 tests plus five new tests passed. Cache tests use a fake encoder only; no synthetic metrics presented as real. Local Python 3.13.2, Intel64; torch/transformers/sentence-transformers/huggingface_hub absent; no HF cache observed; nvidia-smi unavailable. pip install failed getaddrinfo 11001, explicit PyPI retry also failed. Training command stopped at import torch. PDF tools unavailable in this session; prior phase documented review of all three pages. No real extraction, training, latency, paired result, model files or revision. Notebook executed in blocked mode. No Git writes or historical changes. Pretraining overlap cannot be excluded.
+
+Real encoder integration test added: skipped until dependencies and actual artifacts exist (19 passed, 1 skipped).
+
+## 2026-12-06 Phase 3 actual experiment
+User resolved dependencies and snapshot download; pooling legacy/new API compatibility fixed. Frozen CPU MiniLM revision 1110a243fdf4706b3f48f1d95db1a4f5529b4d41; torch 2.15.0+cpu, transformers 5.26.0, sentence-transformers 6.3.0. Fixed hashes and source alignment validated. First run produced all embeddings and locked predictions, then float32 histogram failed because output already unit-normalized by model's Normalize module. Histogram changed to float64; reran same predeclared grid using all three caches, no retuning.
+
+| C | Weight | Validation Macro-F1 | Accuracy |
+|---:|---|---:|---:|
+| 0.1 | None | 0.610488 | 0.720000 |
+| 0.1 | balanced | 0.706786 | 0.737931 |
+| 1 | None | 0.706488 | 0.764138 |
+| 1 | balanced | 0.739947 | 0.769655 |
+| 10 | None | 0.729458 | 0.773793 |
+| 10 | balanced | 0.727316 | 0.761379 |
+
+Selected C=1 balanced; test macro-F1 0.726486, accuracy 0.734160, weighted-F1 0.737489; confusion [[82,5,4],[27,313,91],[14,52,138]]. Negative recall 0.901099. A/B paired 451/102/82/91; McNemar exact p=0.161122 (accuracy, not macro-F1). Extraction train/validation/test 38.435/8.273/8.945 s; selected LR 0.161 s; cold selected train compute 38.596 s; grid selection compute 47.780 s excluding loading and evaluation. CPU latency median/mean/p95 15.371/15.997/22.890 ms, 726 items, 10 warm-up, single thread. Encoder files 91,607,178 bytes, classifier 9,721 bytes. No truncation; max tokens 150/71/77. PCA first two axes 9.719% variance; exploratory only. General semantic similarity can remain high for negations, numeric magnitude, comparisons; domain errors remain. Pretraining overlap unknown; probability calibration not established. No historical data or Git changes.
+
+Final verification: 20/20 tests passed (9.953 s), including actual frozen encoder and inference reload; Notebook executed with all three code cells and plotted outputs.

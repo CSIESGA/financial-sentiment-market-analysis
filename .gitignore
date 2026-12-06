@@ -53,3 +53,5 @@ kaggle.json
 Thumbs.db
 # Private per-row evaluation artifacts
 /results/model_a/private/
+
+/results/model_b/private/

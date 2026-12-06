@@ -37,3 +37,7 @@
 - Hybrid modular architecture: src/data, src/model_a, src/evaluation, src/utils. Use module entry points; no premature model packages.
 - Train-only fitting including TF-IDF; select by validation macro-F1 and retain the fitted train-only model. Do not tune based on test. Keep per-row predictions in ignored private directories; publish aggregate outputs only.
 - Model A lexical tokenization casefolds while preserving numbers, punctuation and negation. Fixed 12-candidate grid; ties choose first candidate in fixed enumeration.
+
+## Phase 3 decisions (2026-12-06)
+- Model B: frozen all-MiniLM-L6-v2, model-defined masked mean pooling, L2 normalization, CPU single thread, batch 32. Cache keyed by split SHA-256, immutable model revision and encoding settings.
+- Six LR candidates only; train-only fitting and validation macro-F1, deterministic first tie. Save classifier and metadata before test feature extraction/evaluation. Exploratory PCA fit on train only.
