@@ -140,3 +140,15 @@ Deadline revision approved by user: omit human verification, adjudication and ka
 Phase 6 actual evaluation complete: user supplied all 400 labels, validated exact IDs; positive/neutral/negative 152/152/96; ambiguous 231. A/B/C/D macro-F1 .365021/.573725/.562872/.598126; accuracy .4575/.5725/.5875/.615. D-C paired bootstrap CI [-.00857,.07988], exact McNemar p=.18485. No human validation, event dependency not resolved, no calibration training; no historical scores modified. See results/external/summary.json.
 
 44/44 tests passed (7.908s). Added pairwise Holm-adjusted McNemar, calibration diagnostics and 50 all-model disagreements. Human verification canceled; cluster-aware inference and semantic event audit omitted. Reproduce: python -m src.external.fast_import; python -m src.external.fast_evaluate; python -m src.external.fast_analysis.
+## Phase 7: market analysis MVP
+Reuse frozen 400 headlines and A/B/C/D prediction files; no additional inference. News range Nov 6-Dec 6, 2026 UTC. Run from root:
+```powershell
+.\.venv\Scripts\python.exe -m src.market.price_collection
+.\.venv\Scripts\python.exe -m src.market.pipeline
+.\.venv\Scripts\python.exe -m src.utils.run_notebook notebooks/07_market_analysis.ipynb
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+Price cache and event records remain under ignored results/market/private. Calendar: https://www.nyse.com/trade/hours-calendars ; fixed cutoff, Thanksgiving closed, next-date close avoids same-day early-close issue. 1/3/5 session returns with identical SPY endpoints, missing endpoints excluded. Summary and statistical_results JSON are Phase 8 inputs. Scatter local/private; other figures aggregate. Tests and notebook executed; network DNS blocked SPY, so no observed market returns until successful user collection. No significance claim. Nominal tests assume independence; ticker-cluster bootstrap spread interval does not resolve cross-ticker dependence.
+Phase 7 actual results: user collected all 41 tickers including SPY; each has 25 daily adjusted closes Oct 30-Dec 4, 2026. No missing event endpoints. Valid news 211/142/99 and aggregated ticker-entry-date groups 124/89/66 at 1/3/5D; right censored 189/258/301. 96 nominal tests, 11 unadjusted p<.05, zero Holm-adjusted p<.05. Strongest nominal result D 3D adjusted score Spearman rho=.285632, p=.006661, Holm=.639475. D 3D positive-minus-negative adjusted mean spread 2.3490 percentage points, ticker-cluster bootstrap 95% CI [-.3136,4.7351] pp. Model A negative groups n=2 per horizon; unreliable class comparisons. No causal/predictive claim. Aggregate figures and summary.json generated; local scatter ignored by Git.
+
+Final verification: 56/56 automated tests passed in 11.234 s; four notebook code cells executed with saved outputs, four public aggregate figures and one private scatter generated.

@@ -107,3 +107,12 @@ Deadline revision approved by user: omit human verification, adjudication and ka
 Phase 6 actual evaluation complete: user supplied all 400 labels, validated exact IDs; positive/neutral/negative 152/152/96; ambiguous 231. A/B/C/D macro-F1 .365021/.573725/.562872/.598126; accuracy .4575/.5725/.5875/.615. D-C paired bootstrap CI [-.00857,.07988], exact McNemar p=.18485. No human validation, event dependency not resolved, no calibration training; no historical scores modified. See results/external/summary.json.
 
 44/44 tests passed (7.908s). Added pairwise Holm-adjusted McNemar, calibration diagnostics and 50 all-model disagreements. Human verification canceled; cluster-aware inference and semantic event audit omitted. Reproduce: python -m src.external.fast_import; python -m src.external.fast_evaluate; python -m src.external.fast_analysis.
+## Phase 7
+- [x] Validate existing 400 IDs and four sets of probabilities.
+- [x] Implement cached yfinance collection, fixed calendar, event alignment and return computation.
+- [x] Implement aggregate statistics and figure generation, demo JSON schema, tests and notebook.
+- [x] User-run Yahoo price collection; rerun pipeline and notebook, verify actual sample counts and results.
+- [x] Interpret observed market results before Phase 8.
+Phase 7 actual collection and analysis: completed 41/41 tickers, 211/142/99 valid news and 124/89/66 ticker-date groups. 96 tests and no Holm-significant associations. JSON, figures and notebook executed. Phase 8 can consume results/market/summary.json.
+
+Final verification: 56/56 automated tests passed in 11.234 s; four notebook code cells executed with saved outputs, four public aggregate figures and one private scatter generated.

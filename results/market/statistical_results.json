@@ -1,0 +1,4370 @@
+[
+  {
+    "model": "a",
+    "horizon": 1,
+    "outcome": "stock_return",
+    "n": 124,
+    "classes": {
+      "negative": {
+        "n": 2,
+        "mean": -0.017681586366771307,
+        "median": -0.017681586366771307,
+        "std": 0.0054166798857728056
+      },
+      "neutral": {
+        "n": 93,
+        "mean": -0.0006784561370029137,
+        "median": 0.0027539736079849053,
+        "std": 0.022650048606578668
+      },
+      "positive": {
+        "n": 29,
+        "mean": -0.002885120414573128,
+        "median": -0.0022315826538547023,
+        "std": 0.030498160838664676
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.01931710356745675,
+        "p": 0.831367916748224,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.011920367323099229,
+        "p": 0.8954589628719519,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0.0015472649636772376,
+        "p": 0.33500509768507547,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.5517241379310345,
+        "p": 0.2408602150537635,
+        "mean_spread": 0.01479646595219818,
+        "ci95": [
+          0.00542696972115945,
+          0.02405682367842737
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 12,
+        "mean": 0.0013560541255375758
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 3,
+        "mean": 0.002419089210888884
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 16,
+        "mean": -0.004270232963738324
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.019753253368361756
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 11,
+        "mean": -0.002014310699544265
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.011971634102158624
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 12,
+        "mean": 0.006192790898444721
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.010531901380603226
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": -0.02151175744551803
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 5,
+        "mean": -0.0028840917942793975
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 3,
+        "mean": -0.007457126905709062
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 13,
+        "mean": -0.002207796654312332
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 7,
+        "mean": -0.015181403151589477
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 1,
+        "mean": -0.013851415288024582
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 21,
+        "mean": 0.0033597877123362273
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.0069379060891265
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.030211714131953966
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 3,
+        "mean": -0.003219286803987272
+      }
+    ]
+  },
+  {
+    "model": "a",
+    "horizon": 1,
+    "outcome": "adjusted_return",
+    "n": 124,
+    "classes": {
+      "negative": {
+        "n": 2,
+        "mean": -0.00758655530898289,
+        "median": -0.00758655530898289,
+        "std": 0.031788766384534574
+      },
+      "neutral": {
+        "n": 93,
+        "mean": 0.0011595172079710244,
+        "median": 0.0026125335494893154,
+        "std": 0.02101697822940602
+      },
+      "positive": {
+        "n": 29,
+        "mean": 0.0005477666765799791,
+        "median": 0.0027443464285512587,
+        "std": 0.025557948827255265
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.10248009831656796,
+        "p": 0.2573833425452404,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.00973971023906317,
+        "p": 0.9145026376068232,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.9243023294857611,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.13793103448275867,
+        "p": 0.7827956989247313,
+        "mean_spread": 0.008134321985562869,
+        "ci95": [
+          -0.02011675119229384,
+          0.03657543377851694
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 12,
+        "mean": 0.0030941740121245564
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 3,
+        "mean": 0.007507726100702865
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 16,
+        "mean": -0.004355657756702477
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.00797135317400044
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 11,
+        "mean": 0.011786889116063909
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.013551930669356144
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 12,
+        "mean": 0.007140902128802122
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.01981038597024576
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.014891496967076479
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.0045865869725108645
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 3,
+        "mean": 0.009095539020138044
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 13,
+        "mean": -0.0050969118615818215
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 7,
+        "mean": -0.00993002024401162
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 1,
+        "mean": -0.030064607585042258
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 21,
+        "mean": 0.0016883215267158302
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.00963335290460643
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.022359634080767094
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 3,
+        "mean": 0.005982824176093267
+      }
+    ]
+  },
+  {
+    "model": "a",
+    "horizon": 3,
+    "outcome": "stock_return",
+    "n": 89,
+    "classes": {
+      "negative": {
+        "n": 2,
+        "mean": 0.01342797581383337,
+        "median": 0.01342797581383337,
+        "std": 0.013234551686997153
+      },
+      "neutral": {
+        "n": 64,
+        "mean": 0.009086457619277628,
+        "median": 0.012249564222154508,
+        "std": 0.04520076664796796
+      },
+      "positive": {
+        "n": 23,
+        "mean": -0.004827595404157771,
+        "median": 0.008035265664479763,
+        "std": 0.05916826400772844
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": -0.11657352985094452,
+        "p": 0.27663045842786727,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": -0.0833745216563383,
+        "p": 0.4372836654057425,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.7097495020963895,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": -0.08695652173913049,
+        "p": 0.8800000000000001,
+        "mean_spread": -0.01825557121799114,
+        "ci95": [
+          -0.04360464827942866,
+          0.006488308709136082
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.007287371557161609
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 3,
+        "mean": -0.01535087225591747
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 13,
+        "mean": -0.006014156512044886
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.026985090100922537
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 6,
+        "mean": -0.014726107132491248
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 4,
+        "mean": 0.005013199041902755
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 7,
+        "mean": 0.03659677059364725
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.008035265664479763
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.0040697345699938214
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.030455427557906867
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.004778245267527015
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 10,
+        "mean": -0.02131914140597251
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 5,
+        "mean": -0.06221727244436226
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.02278621705767292
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 16,
+        "mean": 0.03481879108177405
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.03235776150263599
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.014388750054001087
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.0035177402071731034
+      }
+    ]
+  },
+  {
+    "model": "a",
+    "horizon": 3,
+    "outcome": "adjusted_return",
+    "n": 89,
+    "classes": {
+      "negative": {
+        "n": 2,
+        "mean": -0.004196820740557161,
+        "median": -0.004196820740557161,
+        "std": 0.005941851758691453
+      },
+      "neutral": {
+        "n": 64,
+        "mean": 0.004803390936127791,
+        "median": 0.009423377399676525,
+        "std": 0.038622022227807216
+      },
+      "positive": {
+        "n": 23,
+        "mean": -0.0010181671671800716,
+        "median": 0.004120621265818913,
+        "std": 0.04423480228333999
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": -0.02694087053510328,
+        "p": 0.8021139481332895,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": -0.01234936096633851,
+        "p": 0.9085552668249615,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.7367853336393753,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.21739130434782616,
+        "p": 0.6666666666666667,
+        "mean_spread": 0.0031786535733770898,
+        "ci95": [
+          -0.019423582345736934,
+          0.02194729021444351
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.008608045868399541
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 3,
+        "mean": -0.00233833411007404
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 13,
+        "mean": -0.006277321456877854
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.003223609476403544
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 6,
+        "mean": -0.01741268050970531
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 4,
+        "mean": 0.012589129040859404
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 7,
+        "mean": 0.03009009692704439
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.03417335994512383
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 4.7029308187784835e-06
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.016445104980776448
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.006054449949471685
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 10,
+        "mean": -0.022800435522133823
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 5,
+        "mean": -0.04220760403330019
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 1,
+        "mean": -0.0083983444119331
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 16,
+        "mean": 0.02466086982031164
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.020634875028747012
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.00727173230405731
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.0027853712514969153
+      }
+    ]
+  },
+  {
+    "model": "a",
+    "horizon": 5,
+    "outcome": "stock_return",
+    "n": 66,
+    "classes": {
+      "negative": {
+        "n": 2,
+        "mean": 0.03417767695387486,
+        "median": 0.03417767695387486,
+        "std": 0.031890300777892476
+      },
+      "neutral": {
+        "n": 48,
+        "mean": 0.0025754850447141605,
+        "median": 0.028099546986014357,
+        "std": 0.08069582424565673
+      },
+      "positive": {
+        "n": 16,
+        "mean": -0.00869398199025323,
+        "median": 0.027258410586191717,
+        "std": 0.08240342835820855
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": -0.2343179208850851,
+        "p": 0.05826586461335512,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": -0.09869741871664992,
+        "p": 0.4304456590835546,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.6832794005242464,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": -0.25,
+        "p": 0.6405228758169935,
+        "mean_spread": -0.04287165894412809,
+        "ci95": [
+          -0.09126958458210378,
+          0.003714718745278001
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.003870872396749059
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.01870935502648896
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 10,
+        "mean": -0.010960870942383317
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.02770521222669342
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 6,
+        "mean": -0.04165695878435188
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.05725184580453657
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.045163656476804315
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.027099435758984658
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.011627829019748459
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.0007941476799342984
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.02097162075730097
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 7,
+        "mean": -0.057810535175827495
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.08970512228558747
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.05672752488800126
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 11,
+        "mean": 0.05653611803976395
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.05243831801697518
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.00959462617098883
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.030618345845927042
+      }
+    ]
+  },
+  {
+    "model": "a",
+    "horizon": 5,
+    "outcome": "adjusted_return",
+    "n": 66,
+    "classes": {
+      "negative": {
+        "n": 2,
+        "mean": 0.009798977863952008,
+        "median": 0.009798977863952008,
+        "std": 0.02200882843503744
+      },
+      "neutral": {
+        "n": 48,
+        "mean": -0.0005786889177363808,
+        "median": 0.010194170894536336,
+        "std": 0.06288627412292898
+      },
+      "positive": {
+        "n": 16,
+        "mean": -0.004341479718498006,
+        "median": 0.012548858413954311,
+        "std": 0.06832201365536814
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": -0.10201440350694083,
+        "p": 0.41503598205915326,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.024122446036584373,
+        "p": 0.8475422680310022,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.9780818534803816,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.0625,
+        "p": 0.9411764705882353,
+        "mean_spread": -0.014140457582450014,
+        "ci95": [
+          -0.052810743055864404,
+          0.02431046310091733
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.013643623742642053
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.018378088629302347
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 10,
+        "mean": -0.0098978734430052
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.0347902365260635
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 6,
+        "mean": -0.034970666732962764
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.03338532254168358
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.051074530131051635
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.011870813970164318
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": -0.005763613968434278
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": -0.024775929050900702
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.03945970590426806
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 7,
+        "mean": -0.05997010085260331
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.06748037440287155
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.025361569696338293
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 11,
+        "mean": 0.03762420488542184
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.04816642714193864
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.0064556038691991335
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.013226902857744305
+      }
+    ]
+  },
+  {
+    "model": "b",
+    "horizon": 1,
+    "outcome": "stock_return",
+    "n": 124,
+    "classes": {
+      "negative": {
+        "n": 28,
+        "mean": -0.004182037041396429,
+        "median": -0.004378478872366753,
+        "std": 0.028321398937352874
+      },
+      "neutral": {
+        "n": 34,
+        "mean": 0.002068105778329306,
+        "median": 0.008929426999429113,
+        "std": 0.023811677993224988
+      },
+      "positive": {
+        "n": 62,
+        "mean": -0.0021830104000246887,
+        "median": -0.001310990544970081,
+        "std": 0.023217697722304267
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.01628953579858379,
+        "p": 0.8574921917179799,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": -0.026209201871410126,
+        "p": 0.7726218150163165,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.4135377010289579,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.03801843317972353,
+        "p": 0.776980948714163,
+        "mean_spread": 0.0019990266413717405,
+        "ci95": [
+          -0.012235348690785347,
+          0.01542110407022904
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": 0.009570377060202317
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 5,
+        "mean": -0.002840013262823793
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 5,
+        "mean": -0.002024380369555012
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 4,
+        "mean": 0.004777776943638484
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.01069841744722857
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 9,
+        "mean": -0.011268935077087384
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.01579610246199431
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 6,
+        "mean": -0.010002685409115456
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 7,
+        "mean": 0.003080623325008564
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 3,
+        "mean": 0.0025901290561105204
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 11,
+        "mean": 0.007964264215837413
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": -0.02151175744551803
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.0010313453305301756
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 6,
+        "mean": -0.006475755058264088
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 10,
+        "mean": -0.01383803617741446
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 4,
+        "mean": 9.471327128288132e-05
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 6,
+        "mean": 0.0005050550203044013
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.0052636619638054775
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.015893534255278285
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 14,
+        "mean": -0.000674021936180729
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.033742603728013076
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 1,
+        "mean": -0.04632051696088446
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.021928772393738083
+      }
+    ]
+  },
+  {
+    "model": "b",
+    "horizon": 1,
+    "outcome": "adjusted_return",
+    "n": 124,
+    "classes": {
+      "negative": {
+        "n": 28,
+        "mean": -0.004420861505871022,
+        "median": -0.0073301414573281876,
+        "std": 0.02488128983825571
+      },
+      "neutral": {
+        "n": 34,
+        "mean": 0.002592017201673755,
+        "median": 0.003470352590036363,
+        "std": 0.021875574867248938
+      },
+      "positive": {
+        "n": 62,
+        "mean": 0.0023258509782522556,
+        "median": 0.0029784077553782207,
+        "std": 0.020869943069570494
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.09712667191188039,
+        "p": 0.2832070913203801,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.09476583768467228,
+        "p": 0.29512793796875963,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.4557810293062541,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.16359447004608296,
+        "p": 0.21748210130628465,
+        "mean_spread": 0.006746712484123278,
+        "ci95": [
+          -0.00522400212671401,
+          0.019005998140864032
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": 0.006394578718128163
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.0027559658089806984
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.0027801087624117924
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.006909342410356484
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 5,
+        "mean": -0.00010413391266408389
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 9,
+        "mean": -0.006386132361166018
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.0038524327029718086
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 6,
+        "mean": 0.001978573472358821
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 7,
+        "mean": 0.00798167876559741
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.0024474686053673755
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 11,
+        "mean": 0.012059454845656282
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.014891496967076479
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.009986556879611697
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 6,
+        "mean": 0.005041073027290843
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 10,
+        "mean": -0.01263079316677096
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 4,
+        "mean": 0.00309746826378271
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 6,
+        "mean": -0.0036419895493443786
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.009957373727202179
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.008660164165372339
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 14,
+        "mean": 0.0024330331651467507
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.025378791817096902
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 1,
+        "mean": -0.03130390978005915
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.01080132793776481
+      }
+    ]
+  },
+  {
+    "model": "b",
+    "horizon": 3,
+    "outcome": "stock_return",
+    "n": 89,
+    "classes": {
+      "negative": {
+        "n": 23,
+        "mean": 0.0018389986944998633,
+        "median": 0.005391916681429798,
+        "std": 0.06407103919070914
+      },
+      "neutral": {
+        "n": 23,
+        "mean": 0.005019595930242521,
+        "median": 0.026872895968867327,
+        "std": 0.054294338489550995
+      },
+      "positive": {
+        "n": 43,
+        "mean": 0.007897834153412359,
+        "median": 0.008702557499931984,
+        "std": 0.035719254101938
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.12737487231869257,
+        "p": 0.23423621724654212,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.001603834036459119,
+        "p": 0.988098674242601,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.6877850857092158,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.027300303336703635,
+        "p": 0.8611238338826133,
+        "mean_spread": 0.006058835458912495,
+        "ci95": [
+          -0.03481158071587803,
+          0.04375760817882096
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": 0.018169022473630458
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 2,
+        "mean": -0.031273467884316286
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.004012955227494813
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.006808083367501901
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 4,
+        "mean": 0.01998985227114669
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 8,
+        "mean": -0.015574689205228864
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.007330066328383011
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 4,
+        "mean": -0.01054155580929797
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.00286937268334464
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.01067893299089262
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 6,
+        "mean": 0.04047579897303755
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.0040697345699938214
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 1,
+        "mean": 0.02730193900160316
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.01441533542334178
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 7,
+        "mean": -0.046617043617606845
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.04865743249148957
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 5,
+        "mean": -0.010397234696763947
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 4,
+        "mean": 0.057470789754440005
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 7,
+        "mean": 0.033930992686842285
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 11,
+        "mean": 0.024934143095780147
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.038054151895098975
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 3,
+        "mean": -0.0007470571242501981
+      }
+    ]
+  },
+  {
+    "model": "b",
+    "horizon": 3,
+    "outcome": "adjusted_return",
+    "n": 89,
+    "classes": {
+      "negative": {
+        "n": 23,
+        "mean": -0.004318927849515158,
+        "median": -0.0031492745967351965,
+        "std": 0.053271802073415704
+      },
+      "neutral": {
+        "n": 23,
+        "mean": -2.694191553675041e-06,
+        "median": 0.007629781961968618,
+        "std": 0.03427470923479894
+      },
+      "positive": {
+        "n": 43,
+        "mean": 0.008720996291407112,
+        "median": 0.014325944135084256,
+        "std": 0.03331520242332187
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.2167347633639769,
+        "p": 0.04134191181758466,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.14290714311070218,
+        "p": 0.181551525127611,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.3998928876822646,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.199191102123357,
+        "p": 0.18723373695497159,
+        "mean_spread": 0.01303992414092227,
+        "ci95": [
+          -0.022953781682611345,
+          0.04383383848465532
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": 0.011971102521252419
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 2,
+        "mean": -0.017944860610264568
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 4,
+        "mean": 0.009470893307810313
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 3,
+        "mean": -0.013856780546825894
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 4,
+        "mean": -0.0017259746462862102
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 8,
+        "mean": -0.0033354649701228117
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.019198660667787804
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 4,
+        "mean": 0.0024525684281849203
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.00638312981798958
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 2,
+        "mean": -0.0008274778951625761
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 6,
+        "mean": 0.04107649903745995
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 4.7029308187784835e-06
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 1,
+        "mean": 0.007629781961968618
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.015657438974527982
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 7,
+        "mean": -0.03951808570288638
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.028803790287171838
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 5,
+        "mean": -0.015200880921223802
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 4,
+        "mean": 0.04197143655084862
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 7,
+        "mean": 0.016193989196724545
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 11,
+        "mean": 0.018918752479665627
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.02951296061693398
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 3,
+        "mean": -0.006846746170604397
+      }
+    ]
+  },
+  {
+    "model": "b",
+    "horizon": 5,
+    "outcome": "stock_return",
+    "n": 66,
+    "classes": {
+      "negative": {
+        "n": 16,
+        "mean": -0.015031137602432416,
+        "median": 0.028792838408392973,
+        "std": 0.11065531088562171
+      },
+      "neutral": {
+        "n": 20,
+        "mean": 0.01067815252706703,
+        "median": 0.03670744386245817,
+        "std": 0.0717951942468925
+      },
+      "positive": {
+        "n": 30,
+        "mean": 0.0026603358435851932,
+        "median": 0.01980831091542634,
+        "std": 0.06567370890630905
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.06915770796367812,
+        "p": 0.5811084630457506,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": -0.027215231131881505,
+        "p": 0.8282759178484776,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.8658031607150283,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": -0.008333333333333304,
+        "p": 0.9724027520895232,
+        "mean_spread": 0.01769147344601761,
+        "ci95": [
+          -0.050008460225639796,
+          0.07356722014191099
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.026057715028075523
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 2,
+        "mean": -0.032124291539525895
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.015994455037203703
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.009694610772642609
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 4,
+        "mean": 0.032583684082697184
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 5,
+        "mean": -0.04632549101464274
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.024456317060018273
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.034386413646694
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.07756086172526466
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 1,
+        "mean": 0.0038742599961518742
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.03896891732577701
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.011627829019748459
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 1,
+        "mean": -0.0034796859205407094
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.013019801018855137
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.1086450389391399
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.04462687738653459
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 3,
+        "mean": -0.028796136172613007
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.08081647717585239
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 6,
+        "mean": 0.06402036605227972
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 8,
+        "mean": 0.03928059819613065
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 3,
+        "mean": 0.016602532729301567
+      }
+    ]
+  },
+  {
+    "model": "b",
+    "horizon": 5,
+    "outcome": "adjusted_return",
+    "n": 66,
+    "classes": {
+      "negative": {
+        "n": 16,
+        "mean": -0.02422574217591182,
+        "median": -0.006047350764732173,
+        "std": 0.08478933513256806
+      },
+      "neutral": {
+        "n": 20,
+        "mean": 0.002438684478458214,
+        "median": 0.007331096665929515,
+        "std": 0.05367249924807051
+      },
+      "positive": {
+        "n": 30,
+        "mean": 0.008706513247533817,
+        "median": 0.01726371254011594,
+        "std": 0.053345638601560226
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.17849911282747108,
+        "p": 0.15158045504826698,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.15462382968163038,
+        "p": 0.2151086241688442,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.44721028079094616,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.1958333333333333,
+        "p": 0.28352131424960947,
+        "mean_spread": 0.03293225542344564,
+        "ci95": [
+          -0.023817325223571134,
+          0.07702305855198345
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.018542726252958386
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 2,
+        "mean": -0.011728056975649215
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.0003550616764855796
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.021388357567953764
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 4,
+        "mean": -0.0024836621376476686
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 5,
+        "mean": -0.01621152145392346
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.04712012005070476
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.0037009391079952936
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.06893313275703239
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 1,
+        "mean": 0.0042037720677160495
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.05260793851154129
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": -0.005763613968434278
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 1,
+        "mean": -0.03141584891373095
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.010661848358098802
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.09610130351670168
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.0409100363360451
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 3,
+        "mean": -0.028825192329355247
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.06001567773859847
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 6,
+        "mean": 0.040534909208198244
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 8,
+        "mean": 0.03210043383508586
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 3,
+        "mean": 0.008712703532047525
+      }
+    ]
+  },
+  {
+    "model": "c",
+    "horizon": 1,
+    "outcome": "stock_return",
+    "n": 124,
+    "classes": {
+      "negative": {
+        "n": 32,
+        "mean": -0.005295924860236462,
+        "median": -0.0037015430358144363,
+        "std": 0.029496215662666712
+      },
+      "neutral": {
+        "n": 61,
+        "mean": -0.0003514489022132769,
+        "median": 0.0012454353268169793,
+        "std": 0.02563959221363566
+      },
+      "positive": {
+        "n": 31,
+        "mean": 0.0002832223569400766,
+        "median": 0.002457613325388408,
+        "std": 0.015120935813435007
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.0668324154209284,
+        "p": 0.4608170006313359,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.0414878581605292,
+        "p": 0.6473063746256154,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.7087812206868092,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.07258064516129026,
+        "p": 0.6255073924725202,
+        "mean_spread": 0.005579147217176539,
+        "ci95": [
+          -0.003410769767109556,
+          0.015017141429101826
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.005946930485753166
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.005718289297952442
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.003759127592131928
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.005943555992563169
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 12,
+        "mean": -0.0070610066221676775
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 3,
+        "mean": 0.012694730268410984
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.032458757442832
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 6,
+        "mean": 0.008665946599146953
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.0015590792145649735
+      },
+      {
+        "sector": "energy",
+        "label": "negative",
+        "n": 4,
+        "mean": 0.0031965335324617428
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.011631208843592547
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.005229255668022126
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.013341630431646101
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 3,
+        "mean": 0.0002648508632751012
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.008103722215143827
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.011606942039227696
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 7,
+        "mean": -0.004911190084800946
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 8,
+        "mean": -0.005319767222180194
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 6,
+        "mean": 0.008976519339397174
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 14,
+        "mean": -0.00023421770689972612
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 7,
+        "mean": 0.005830512710983116
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 3,
+        "mean": -0.003219286803987272
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.030211714131953966
+      }
+    ]
+  },
+  {
+    "model": "c",
+    "horizon": 1,
+    "outcome": "adjusted_return",
+    "n": 124,
+    "classes": {
+      "negative": {
+        "n": 32,
+        "mean": -0.003792160265343899,
+        "median": -0.0014301332753298146,
+        "std": 0.024258217630678754
+      },
+      "neutral": {
+        "n": 61,
+        "mean": 0.002412796902987035,
+        "median": 0.0025248160867827885,
+        "std": 0.023658954475475814
+      },
+      "positive": {
+        "n": 31,
+        "mean": 0.0026682497017082103,
+        "median": 0.003647813279430645,
+        "std": 0.01562454243258557
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.11377498033044844,
+        "p": 0.20831824718052577,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.08347462310727348,
+        "p": 0.3566694388566942,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.566541514913746,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.127016129032258,
+        "p": 0.3901968448325377,
+        "mean_spread": 0.006460409967052109,
+        "ci95": [
+          -3.922317604027069e-05,
+          0.012337732096759342
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.008064753962160266
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.011071188227479878
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.005703765219282786
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.006395267433190892
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 12,
+        "mean": -0.007970150244425711
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 3,
+        "mean": -0.003059076607234886
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.015318336568404256
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 6,
+        "mean": 0.01922722119199083
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.004271615344190094
+      },
+      {
+        "sector": "energy",
+        "label": "negative",
+        "n": 4,
+        "mean": 0.0024936007552431028
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.013901526022725028
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.0020624931416721726
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.004643441993932795
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 3,
+        "mean": 0.012776586367959678
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 4,
+        "mean": 0.004373601449575076
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.019072012732602905
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 7,
+        "mean": -0.0020606872806171145
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 8,
+        "mean": -0.003248140160163837
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 6,
+        "mean": 0.003202081569956272
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 14,
+        "mean": -0.0020820480739660347
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 7,
+        "mean": 0.009070441802115596
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.005982824176093267
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.022359634080767094
+      }
+    ]
+  },
+  {
+    "model": "c",
+    "horizon": 3,
+    "outcome": "stock_return",
+    "n": 89,
+    "classes": {
+      "negative": {
+        "n": 27,
+        "mean": 0.0009564975271545798,
+        "median": 0.005391916681429798,
+        "std": 0.04887845523179391
+      },
+      "neutral": {
+        "n": 44,
+        "mean": 0.010067279566027286,
+        "median": 0.018510818012342778,
+        "std": 0.04930928373558821
+      },
+      "positive": {
+        "n": 18,
+        "mean": 0.0015871561570795561,
+        "median": 0.01176093202661399,
+        "std": 0.04904657560870697
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.07017364657814097,
+        "p": 0.5134568710847327,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.06575544372186752,
+        "p": 0.5403860277475401,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.5259553278095794,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.09053497942386834,
+        "p": 0.6184010385261576,
+        "mean_spread": 0.0006306586299249763,
+        "ci95": [
+          -0.02186322973266877,
+          0.023207621462776707
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.028705157690087458
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 4,
+        "mean": 0.04374252503939763
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.00959897800880638
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.012737563217313083
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 10,
+        "mean": -0.010438964040451758
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.02098154814891995
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.02777364803634369
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.007687860754208575
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 3,
+        "mean": 0.021951442593554676
+      },
+      {
+        "sector": "energy",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.02728435150302344
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.03647192106218804
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.0040697345699938214
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.011261846867038072
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.033608916114210574
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 3,
+        "mean": -0.044042218294688316
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 7,
+        "mean": -0.02150375840747489
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 5,
+        "mean": -0.04832496250902944
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 6,
+        "mean": 0.04690025159461684
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 11,
+        "mean": 0.028391721192187188
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.0295930478394955
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.0035177402071731034
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.014388750054001087
+      }
+    ]
+  },
+  {
+    "model": "c",
+    "horizon": 3,
+    "outcome": "adjusted_return",
+    "n": 89,
+    "classes": {
+      "negative": {
+        "n": 27,
+        "mean": -0.0013758623444023454,
+        "median": -0.0031492745967351965,
+        "std": 0.04126007973335656
+      },
+      "neutral": {
+        "n": 44,
+        "mean": 0.005585310920350878,
+        "median": 0.010633335606722416,
+        "std": 0.039641771493074365
+      },
+      "positive": {
+        "n": 18,
+        "mean": 0.0037222297994081843,
+        "median": 0.01668154302704905,
+        "std": 0.03841327540705508
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.14022812393598913,
+        "p": 0.1899609052214963,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.14035491582533122,
+        "p": 0.1895566597128243,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.3988550384273506,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.20576131687242794,
+        "p": 0.2514521865080218,
+        "mean_spread": 0.00509809214381053,
+        "ci95": [
+          -0.01451507583642236,
+          0.023634541378951848
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.0267248276328673
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 4,
+        "mean": 0.04180772929046714
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.014121292809721075
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.004324840714840554
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 10,
+        "mean": -0.010595714907688547
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.008912333472879397
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.017562265239228186
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.01582859726033581
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 3,
+        "mean": 0.021205095281041975
+      },
+      {
+        "sector": "energy",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.025446405749551853
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.0336929642371558
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 4.7029308187784835e-06
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.006842115955720152
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.02526042799958428
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 3,
+        "mean": -0.051170507284152955
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 7,
+        "mean": -0.012375961042184762
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 5,
+        "mean": -0.039779825248017396
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 6,
+        "mean": 0.0394147896423071
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 11,
+        "mean": 0.011082264889220221
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.026191259244304634
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.0027853712514969153
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.00727173230405731
+      }
+    ]
+  },
+  {
+    "model": "c",
+    "horizon": 5,
+    "outcome": "stock_return",
+    "n": 66,
+    "classes": {
+      "negative": {
+        "n": 19,
+        "mean": -0.002460569366918677,
+        "median": 0.030618345845927042,
+        "std": 0.07587439919955645
+      },
+      "neutral": {
+        "n": 37,
+        "mean": 0.0062672277657559,
+        "median": 0.029262853428986713,
+        "std": 0.08307446944174703
+      },
+      "positive": {
+        "n": 10,
+        "mean": -0.013226168515153569,
+        "median": -0.015443552120366022,
+        "std": 0.07986077714711745
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": -0.03838847719444735,
+        "p": 0.7595867474212483,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": -0.0721502437320143,
+        "p": 0.5648158813229063,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.40882299199329175,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": -0.19999999999999996,
+        "p": 0.395971322295421,
+        "mean_spread": -0.010765599148234892,
+        "ci95": [
+          -0.05720631229295943,
+          0.02936625482387147
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 3,
+        "mean": -0.03766913656620796
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 3,
+        "mean": 0.05961742633013537
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.08390921736101487
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.030299326137832372
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 8,
+        "mean": -0.021275920212437238
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.02770521222669342
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.05457006684857199
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.029637777038786634
+      },
+      {
+        "sector": "energy",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.03069745679341751
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 4,
+        "mean": 0.034330983259550474
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.011627829019748459
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.00874596741838013
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.005067981280409306
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.062259009345910665
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 5,
+        "mean": -0.08401069802557141
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.054730681638365974
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 4,
+        "mean": 0.06120378427127576
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 10,
+        "mean": 0.05582042110693373
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 3,
+        "mean": 0.04593235508528012
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.030618345845927042
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.00959462617098883
+      }
+    ]
+  },
+  {
+    "model": "c",
+    "horizon": 5,
+    "outcome": "adjusted_return",
+    "n": 66,
+    "classes": {
+      "negative": {
+        "n": 19,
+        "mean": -0.0039970019431582356,
+        "median": 0.0042037720677160495,
+        "std": 0.06279781824403093
+      },
+      "neutral": {
+        "n": 37,
+        "mean": 0.004117145282379993,
+        "median": 0.01897451314511589,
+        "std": 0.06326682297262479
+      },
+      "positive": {
+        "n": 10,
+        "mean": -0.015403412634746361,
+        "median": -0.017801504781122357,
+        "std": 0.06540321633207241
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.0008976098528337336,
+        "p": 0.9942928715146149,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": -0.04836522010949937,
+        "p": 0.6997638020163272,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0.0024534915344017485,
+        "p": 0.34051878592326595,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": -0.16842105263157892,
+        "p": 0.4769672635392853,
+        "mean_spread": -0.011406410691588126,
+        "ci95": [
+          -0.05047220620618572,
+          0.021909473185510623
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 3,
+        "mean": -0.029493954097547515
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 3,
+        "mean": 0.049790081306115654
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.029426440171098855
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.007095335669352609
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 8,
+        "mean": -0.014146175721094653
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.0347902365260635
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.03854000169284552
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.029683105389359365
+      },
+      {
+        "sector": "energy",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.039325185761649784
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 4,
+        "mean": 0.04714827327553073
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": -0.005763613968434278
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.004021928495268556
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.018136009188070457
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.07402160885771464
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 5,
+        "mean": -0.0682618091841736
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.05008998498585304
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 4,
+        "mean": 0.05360942952703315
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 10,
+        "mean": 0.033694374155635774
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 3,
+        "mean": 0.042892833160393794
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.013226902857744305
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.0064556038691991335
+      }
+    ]
+  },
+  {
+    "model": "d",
+    "horizon": 1,
+    "outcome": "stock_return",
+    "n": 124,
+    "classes": {
+      "negative": {
+        "n": 29,
+        "mean": -0.010416523704470285,
+        "median": -0.012755888595760045,
+        "std": 0.026377515727230447
+      },
+      "neutral": {
+        "n": 61,
+        "mean": 0.0027118202175738194,
+        "median": 0.005763202346848573,
+        "std": 0.02304771195641197
+      },
+      "positive": {
+        "n": 34,
+        "mean": -0.0013373509217587953,
+        "median": 0.0023730599638337457,
+        "std": 0.024102973070040067
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.16268135326514555,
+        "p": 0.07103685663828842,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.1356579565121231,
+        "p": 0.1330254118601828,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0.04365470751820161,
+        "p": 0.026223225148090775,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.27180527383367137,
+        "p": 0.06562798480447571,
+        "mean_spread": 0.00907917278271149,
+        "ci95": [
+          -0.004380993843287552,
+          0.0203865168726509
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": 0.0038636595072645274
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.0025729569088259047
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.008186017833906156
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.004612623699907725
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 12,
+        "mean": -0.004984085591640745
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 4,
+        "mean": 0.005441639754195954
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.032458757442832
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 7,
+        "mean": 0.006651554725958924
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 4,
+        "mean": 0.003307548146498529
+      },
+      {
+        "sector": "energy",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.008838153385824277
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.011194700785222125
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 4,
+        "mean": 0.005873998508103662
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 3,
+        "mean": -0.01150909579495285
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.005164964312852516
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.008526559593722172
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 8,
+        "mean": -0.018307137322552527
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.006559135069657484
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 7,
+        "mean": -0.0030442507621505515
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.013896165318484366
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 16,
+        "mean": 0.0072523408849665405
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 7,
+        "mean": 0.004420123461591644
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.05345765141641645
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.030211714131953966
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.031557755914189134
+      }
+    ]
+  },
+  {
+    "model": "d",
+    "horizon": 1,
+    "outcome": "adjusted_return",
+    "n": 124,
+    "classes": {
+      "negative": {
+        "n": 29,
+        "mean": -0.008332352966071897,
+        "median": -0.010569457318885367,
+        "std": 0.023940707758071552
+      },
+      "neutral": {
+        "n": 61,
+        "mean": 0.0041520690399729195,
+        "median": 0.003647813279430645,
+        "std": 0.022027065231215705
+      },
+      "positive": {
+        "n": 34,
+        "mean": 0.002850271997702818,
+        "median": 0.004653956461545317,
+        "std": 0.018817860461631458
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.1691392604248623,
+        "p": 0.060390195524537026,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.19038603724184694,
+        "p": 0.03417586105957577,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0.039634279522600964,
+        "p": 0.03344429997987744,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.3326572008113591,
+        "p": 0.02415504493577445,
+        "mean_spread": 0.011182624963774715,
+        "ci95": [
+          -0.00027940733228058935,
+          0.020071880478485474
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": 0.000451998513177565
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.007919858999560686
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.0029827990573850216
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.0028604543026494733
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 12,
+        "mean": -0.006739657052600915
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.0026195636073321205
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.015318336568404256
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 7,
+        "mean": 0.014509245532551365
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 4,
+        "mean": 0.008789171286258973
+      },
+      {
+        "sector": "energy",
+        "label": "negative",
+        "n": 2,
+        "mean": -0.008926163112388974
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 8,
+        "mean": 0.012906989763329671
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 4,
+        "mean": 0.00997700140106439
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.005486488215708185
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.016424263979466724
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 4,
+        "mean": 0.003950764070996732
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 8,
+        "mean": -0.022142180424634728
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.010192731888751094
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 7,
+        "mean": -0.0013708874221889536
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.015710006948475824
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 16,
+        "mean": 0.0030774563798868157
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 7,
+        "mean": 0.009593947816390938
+      },
+      {
+        "sector": "technology",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.053024541854979734
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.022359634080767094
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.017538034663349966
+      }
+    ]
+  },
+  {
+    "model": "d",
+    "horizon": 3,
+    "outcome": "stock_return",
+    "n": 89,
+    "classes": {
+      "negative": {
+        "n": 22,
+        "mean": -0.013455994743208622,
+        "median": -0.00027974315418238804,
+        "std": 0.04530890221332599
+      },
+      "neutral": {
+        "n": 47,
+        "mean": 0.013410731223575357,
+        "median": 0.014945223921805972,
+        "std": 0.04147733932196755
+      },
+      "positive": {
+        "n": 20,
+        "mean": 0.008154103090417707,
+        "median": 0.01908400608831251,
+        "std": 0.0632777241180812
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.2291964589717399,
+        "p": 0.030732690124173605,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.1980605016922187,
+        "p": 0.062806045359422,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0.0476639143268749,
+        "p": 0.04738032048868459,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.30000000000000004,
+        "p": 0.09903044299021829,
+        "mean_spread": 0.02161009783362633,
+        "ci95": [
+          -0.014366825168181847,
+          0.05230541965442956
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.0023040379965157064
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 4,
+        "mean": 0.03370283029295115
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.055522387749842805
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.016132406325148563
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 11,
+        "mean": -0.008949251218443225
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.02098154814891995
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.02777364803634369
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 4,
+        "mean": -0.0026004424296604545
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.026596257618340058
+      },
+      {
+        "sector": "energy",
+        "label": "negative",
+        "n": 1,
+        "mean": -0.019071415492466492
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 6,
+        "mean": 0.03582233029184775
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.06835009356139055
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.0040697345699938214
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.011261846867038072
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.033608916114210574
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 6,
+        "mean": -0.04181462217555262
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 5,
+        "mean": -0.007149864436015863
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.059410180262035345
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.02006916636761828
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 13,
+        "mean": 0.02875774815728223
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 6,
+        "mean": 0.0512695761219523
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.014388750054001087
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.0035177402071731034
+      }
+    ]
+  },
+  {
+    "model": "d",
+    "horizon": 3,
+    "outcome": "adjusted_return",
+    "n": 89,
+    "classes": {
+      "negative": {
+        "n": 22,
+        "mean": -0.014834955380927606,
+        "median": -0.006587329994799607,
+        "std": 0.03486226589522686
+      },
+      "neutral": {
+        "n": 47,
+        "mean": 0.009124990036997195,
+        "median": 0.01389086612497259,
+        "std": 0.03514785352370169
+      },
+      "positive": {
+        "n": 20,
+        "mean": 0.008655001011373092,
+        "median": 0.023736248858712727,
+        "std": 0.04919888633453872
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.28563159686755196,
+        "p": 0.0066612006165251035,
+        "p_holm": 0.6394752591864099
+      },
+      "spearman_ordinal": {
+        "effect": 0.26519806774428034,
+        "p": 0.012016776081124914,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0.06793362913783886,
+        "p": 0.019818368824703017,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.3909090909090909,
+        "p": 0.031298367807306035,
+        "mean_spread": 0.023489956392300698,
+        "ci95": [
+          -0.0031358638873135824,
+          0.04735118707223949
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 5,
+        "mean": -0.008009369803020739
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 4,
+        "mean": 0.04138872164490173
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.031829336473764513
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.007687566628752918
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 11,
+        "mean": -0.009850705471806331
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.008912333472879397
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.017562265239228186
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 4,
+        "mean": -0.010841292628797128
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "positive",
+        "n": 2,
+        "mean": 0.029747332288653505
+      },
+      {
+        "sector": "energy",
+        "label": "negative",
+        "n": 1,
+        "mean": -0.004228074873674603
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 6,
+        "mean": 0.031102667074910512
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.06241611085864607
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 4.7029308187784835e-06
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.006842115955720152
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.02526042799958428
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 6,
+        "mean": -0.042769919580189365
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.0008287377443503719
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 4,
+        "mean": -0.04664163665711371
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.009798215919365102
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 13,
+        "mean": 0.01508116832104227
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 6,
+        "mean": 0.0439833519875239
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.00727173230405731
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 2,
+        "mean": -0.0027853712514969153
+      }
+    ]
+  },
+  {
+    "model": "d",
+    "horizon": 5,
+    "outcome": "stock_return",
+    "n": 66,
+    "classes": {
+      "negative": {
+        "n": 15,
+        "mean": -0.02072599683815167,
+        "median": 0.026936240543042,
+        "std": 0.08713066207221982
+      },
+      "neutral": {
+        "n": 38,
+        "mean": 0.00781360792345826,
+        "median": 0.028037231187338363,
+        "std": 0.07522093195039349
+      },
+      "positive": {
+        "n": 13,
+        "mean": 0.005142136591602991,
+        "median": 0.02770521222669342,
+        "std": 0.08565748385936621
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.0969209894583029,
+        "p": 0.43882988788424826,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.04946305131091901,
+        "p": 0.6932831651965647,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.5675122781353878,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.05641025641025643,
+        "p": 0.8178378992551184,
+        "mean_spread": 0.02586813342975466,
+        "ci95": [
+          -0.044836083981036216,
+          0.07332886911436944
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.017114424019384233
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 3,
+        "mean": 0.014964004096842953
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.11429963241791419
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.026936240543042
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 9,
+        "mean": -0.015171661107430574
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.02770521222669342
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.05457006684857199
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.029637777038786634
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.03295229601231968
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.03395736656343851
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.011627829019748459
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.00874596741838013
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.005067981280409306
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.0708037735878912
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 4,
+        "mean": -0.05786898746950528
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 3,
+        "mean": -0.08293439704785215
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.050349033776317276
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 10,
+        "mean": 0.050751665252180486
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.06652033866716825
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.00959462617098883
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.030618345845927042
+      }
+    ]
+  },
+  {
+    "model": "d",
+    "horizon": 5,
+    "outcome": "adjusted_return",
+    "n": 66,
+    "classes": {
+      "negative": {
+        "n": 15,
+        "mean": -0.02157861764982243,
+        "median": -0.005763613968434278,
+        "std": 0.07087885094382797
+      },
+      "neutral": {
+        "n": 38,
+        "mean": 0.006610871568330655,
+        "median": 0.013711862952640153,
+        "std": 0.05534122126132257
+      },
+      "positive": {
+        "n": 13,
+        "mean": -0.00039820328220298615,
+        "median": 0.006578139984874887,
+        "std": 0.0733620443267317
+      }
+    },
+    "tests": {
+      "spearman_score": {
+        "effect": 0.15261454962947504,
+        "p": 0.22120192879380934,
+        "p_holm": 1
+      },
+      "spearman_ordinal": {
+        "effect": 0.10094596131734564,
+        "p": 0.419964530031962,
+        "p_holm": 1
+      },
+      "kruskal": {
+        "effect": 0,
+        "p": 0.4084335395890626,
+        "p_holm": 1
+      },
+      "positive_negative": {
+        "effect": 0.14871794871794863,
+        "p": 0.5189823900781524,
+        "mean_spread": 0.021180414367619443,
+        "ci95": [
+          -0.04148739104760101,
+          0.06134668997308724
+        ],
+        "p_holm": 1
+      }
+    },
+    "industries": [
+      {
+        "sector": "communication",
+        "label": "negative",
+        "n": 3,
+        "mean": 0.02297608068872714
+      },
+      {
+        "sector": "communication",
+        "label": "neutral",
+        "n": 3,
+        "mean": 0.01765560284782845
+      },
+      {
+        "sector": "communication",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.0904331091550612
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "negative",
+        "n": 1,
+        "mean": 0.003732250074562238
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "neutral",
+        "n": 9,
+        "mean": -0.011412331611623805
+      },
+      {
+        "sector": "consumer_discretionary",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.0347902365260635
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.03854000169284552
+      },
+      {
+        "sector": "consumer_staples",
+        "label": "neutral",
+        "n": 3,
+        "mean": -0.029683105389359365
+      },
+      {
+        "sector": "energy",
+        "label": "neutral",
+        "n": 5,
+        "mean": 0.04199539411978441
+      },
+      {
+        "sector": "energy",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.057266494026500414
+      },
+      {
+        "sector": "financials",
+        "label": "negative",
+        "n": 1,
+        "mean": -0.005763613968434278
+      },
+      {
+        "sector": "financials",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.004021928495268556
+      },
+      {
+        "sector": "financials",
+        "label": "positive",
+        "n": 1,
+        "mean": -0.018136009188070457
+      },
+      {
+        "sector": "healthcare",
+        "label": "negative",
+        "n": 4,
+        "mean": -0.07651944014519987
+      },
+      {
+        "sector": "healthcare",
+        "label": "neutral",
+        "n": 4,
+        "mean": -0.04414950723347125
+      },
+      {
+        "sector": "healthcare",
+        "label": "positive",
+        "n": 3,
+        "mean": -0.06901213802167498
+      },
+      {
+        "sector": "industrials",
+        "label": "negative",
+        "n": 2,
+        "mean": 0.03483081221626788
+      },
+      {
+        "sector": "industrials",
+        "label": "neutral",
+        "n": 10,
+        "mean": 0.033567260533179946
+      },
+      {
+        "sector": "industrials",
+        "label": "positive",
+        "n": 5,
+        "mean": 0.05494514587626731
+      },
+      {
+        "sector": "technology",
+        "label": "neutral",
+        "n": 2,
+        "mean": 0.0064556038691991335
+      },
+      {
+        "sector": "technology",
+        "label": "positive",
+        "n": 1,
+        "mean": 0.013226902857744305
+      }
+    ]
+  }
+]

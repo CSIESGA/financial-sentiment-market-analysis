@@ -1,0 +1,100 @@
+test_audit_counts (data.test_data_audit.DataAuditTests.test_audit_counts) ... ok
+test_normalization_preserves_meaning (data.test_data_audit.DataAuditTests.test_normalization_preserves_meaning) ... ok
+test_notebook_outputs (data.test_data_audit.DataAuditTests.test_notebook_outputs) ... ok
+test_raw_integrity (data.test_data_audit.DataAuditTests.test_raw_integrity) ... ok
+test_counts_and_conflicts (data.test_preprocessing.PreprocessingTests.test_counts_and_conflicts) ... ok
+test_no_leakage_and_stratification (data.test_preprocessing.PreprocessingTests.test_no_leakage_and_stratification) ... ok
+test_overlap_rejected (data.test_preprocessing.PreprocessingTests.test_overlap_rejected) ... ok
+test_preservation_and_first_duplicate (data.test_preprocessing.PreprocessingTests.test_preservation_and_first_duplicate) ... ok
+test_reproducibility_and_persisted_outputs (data.test_preprocessing.PreprocessingTests.test_reproducibility_and_persisted_outputs) ... ok
+test_agreement (external.test_external.ExternalTests.test_agreement) ... ok
+test_annotation_round_trip (external.test_external.ExternalTests.test_annotation_round_trip) ... ok
+test_audit (external.test_external.ExternalTests.test_audit) ... ok
+test_dedup (external.test_external.ExternalTests.test_dedup) ... ok
+test_parse (external.test_external.ExternalTests.test_parse) ... ok
+test_sampling (external.test_external.ExternalTests.test_sampling) ... ok
+test_tamper (external.test_external.ExternalTests.test_tamper) ... ok
+test_timestamp (external.test_external.ExternalTests.test_timestamp) ... ok
+test_convert (external.test_yahoo.YahooTests.test_convert) ... ok
+test_permission (external.test_yahoo.YahooTests.test_permission) ... ok
+test_calendar (market.test_market.MarketTests.test_calendar) ... ok
+test_censored (market.test_market.MarketTests.test_censored) ... ok
+test_holiday (market.test_market.MarketTests.test_holiday) ... ok
+test_merge (market.test_market.MarketTests.test_merge) ... ok
+test_missing (market.test_market.MarketTests.test_missing) ... ok
+test_no_lookahead (market.test_market.MarketTests.test_no_lookahead) ... ok
+test_pre_during_after (market.test_market.MarketTests.test_pre_during_after) ... ok
+test_returns (market.test_market.MarketTests.test_returns) ... ok
+test_statistics (market.test_market.MarketTests.test_statistics) ... ok
+test_timezone_required (market.test_market.MarketTests.test_timezone_required) ... ok
+test_utc_conversion (market.test_market.MarketTests.test_utc_conversion) ... ok
+test_weekend (market.test_market.MarketTests.test_weekend) ... ok
+test_fixed_split (model_a.test_model_a.ModelATests.test_fixed_split) ... ok
+test_real_artifact (model_a.test_model_a.ModelATests.test_real_artifact) ... ok
+test_roundtrip (model_a.test_model_a.ModelATests.test_roundtrip) ... ok
+test_selection_validation_only (model_a.test_model_a.ModelATests.test_selection_validation_only) ... ok
+test_train_only_features (model_a.test_model_a.ModelATests.test_train_only_features) ... ok
+test_cache (model_b.test_model_b.Tests.test_cache) ... ok
+test_fixed_integrity (model_b.test_model_b.Tests.test_fixed_integrity) ... ok
+test_invalid_embeddings (model_b.test_model_b.Tests.test_invalid_embeddings) ... ok
+test_pair_alignment (model_b.test_model_b.Tests.test_pair_alignment) ... ok
+test_real_encoder_and_inference (model_b.test_model_b.Tests.test_real_encoder_and_inference) ... 
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2097.50it/s]
+C:\Users\黃翊峰\Desktop\financial-sentiment-market-analysis\src\model_b\encoder.py:41: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  if self.model.get_sentence_embedding_dimension() != DIM:
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1992.00it/s]
+C:\Users\黃翊峰\Desktop\financial-sentiment-market-analysis\src\model_b\encoder.py:41: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  if self.model.get_sentence_embedding_dimension() != DIM:
+ok
+test_selection_and_reload (model_b.test_model_b.Tests.test_selection_and_reload) ... ok
+test_alignment (model_c.test_model_c.TestC.test_alignment) ... ok
+test_integrity (model_c.test_model_c.TestC.test_integrity) ... ok
+test_mapping (model_c.test_model_c.TestC.test_mapping) ... ok
+test_model (model_c.test_model_c.TestC.test_model) ... 
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 220.37it/s]
+
+Loading weights:   0%|          | 0/25 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 25/25 [00:00<00:00, 5465.32it/s]
+ok
+test_real_checkpoint (model_c.test_model_c.TestC.test_real_checkpoint) ... 
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  14%|█▍        | 29/201 [00:00<00:00, 278.38it/s]
+Loading weights:  28%|██▊       | 57/201 [00:00<00:00, 253.33it/s]
+Loading weights:  41%|████▏     | 83/201 [00:00<00:00, 234.08it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 575.32it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  21%|██▏       | 43/201 [00:00<00:00, 410.37it/s]
+Loading weights:  47%|████▋     | 95/201 [00:00<00:00, 457.77it/s]
+Loading weights:  70%|███████   | 141/201 [00:00<00:00, 374.41it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 549.92it/s]
+ok
+test_selection (model_c.test_model_c.TestC.test_selection) ... ok
+test_alignment (model_d.test_model_d.TestMapping.test_alignment) ... ok
+test_bad_mapping (model_d.test_model_d.TestMapping.test_bad_mapping) ... ok
+test_mapping (model_d.test_model_d.TestMapping.test_mapping) ... ok
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 27/201 [00:00<00:00, 266.09it/s]
+Loading weights:  27%|██▋       | 54/201 [00:00<00:00, 258.19it/s]
+Loading weights:  40%|███▉      | 80/201 [00:00<00:00, 247.95it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 545.56it/s]
+test_batch_padding_probabilities (model_d.test_model_d.TestRealFinBERT.test_batch_padding_probabilities) ... ok
+test_invalid (model_d.test_model_d.TestRealFinBERT.test_invalid) ... ok
+test_loading_mapping (model_d.test_model_d.TestRealFinBERT.test_loading_mapping) ... ok
+test_no_update (model_d.test_model_d.TestRealFinBERT.test_no_update) ... ok
+test_reload (model_d.test_model_d.TestRealFinBERT.test_reload) ... 
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  15%|█▌        | 31/201 [00:00<00:00, 303.46it/s]
+Loading weights:  31%|███       | 62/201 [00:00<00:00, 180.05it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 598.58it/s]
+ok
+
+----------------------------------------------------------------------
+Ran 56 tests in 11.234s
+
+OK
