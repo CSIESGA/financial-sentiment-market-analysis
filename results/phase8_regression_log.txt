@@ -1,0 +1,49 @@
+........................................
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1728.51it/s]
+C:\Users\黃翊峰\Desktop\financial-sentiment-market-analysis\src\model_b\encoder.py:41: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  if self.model.get_sentence_embedding_dimension() != DIM:
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1469.96it/s]
+C:\Users\黃翊峰\Desktop\financial-sentiment-market-analysis\src\model_b\encoder.py:41: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  if self.model.get_sentence_embedding_dimension() != DIM:
+.....
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 167.66it/s]
+
+Loading weights:   0%|          | 0/25 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 25/25 [00:00<00:00, 6666.94it/s]
+.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  10%|█         | 21/201 [00:00<00:00, 205.17it/s]
+Loading weights:  21%|██        | 42/201 [00:00<00:00, 204.08it/s]
+Loading weights:  35%|███▍      | 70/201 [00:00<00:00, 235.51it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 613.94it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 17/201 [00:00<00:01, 160.69it/s]
+Loading weights:  28%|██▊       | 57/201 [00:00<00:00, 266.95it/s]
+Loading weights:  42%|████▏     | 84/201 [00:00<00:00, 197.60it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 460.73it/s]
+.....
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  14%|█▍        | 28/201 [00:00<00:00, 248.31it/s]
+Loading weights:  26%|██▋       | 53/201 [00:00<00:00, 227.10it/s]
+Loading weights:  38%|███▊      | 76/201 [00:00<00:00, 175.29it/s]
+Loading weights:  48%|████▊     | 97/201 [00:00<00:00, 185.00it/s]
+Loading weights:  58%|█████▊    | 117/201 [00:00<00:00, 178.66it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 312.71it/s]
+....
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 17/201 [00:00<00:01, 136.90it/s]
+Loading weights:  15%|█▌        | 31/201 [00:00<00:01, 136.03it/s]
+Loading weights:  22%|██▏       | 45/201 [00:00<00:01, 137.62it/s]
+Loading weights:  29%|██▉       | 59/201 [00:00<00:01, 125.46it/s]
+Loading weights:  36%|███▌      | 72/201 [00:00<00:01, 103.84it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 313.42it/s]
+.
+----------------------------------------------------------------------
+Ran 56 tests in 19.039s
+
+OK

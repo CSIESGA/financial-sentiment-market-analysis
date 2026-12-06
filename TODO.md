@@ -116,3 +116,15 @@ Phase 6 actual evaluation complete: user supplied all 400 labels, validated exac
 Phase 7 actual collection and analysis: completed 41/41 tickers, 211/142/99 valid news and 124/89/66 ticker-date groups. 96 tests and no Holm-significant associations. JSON, figures and notebook executed. Phase 8 can consume results/market/summary.json.
 
 Final verification: 56/56 automated tests passed in 11.234 s; four notebook code cells executed with saved outputs, four public aggregate figures and one private scatter generated.
+
+## Phase 8
+- [x] FastAPI routers, schemas, lazy offline inference and aggregate-only services.
+- [x] Five-section responsive dashboard, metrics and confusion matrices, market filters, offline API docs and startup script.
+- [x] Direct real A/B/C/D inference and repeated-load verification; aggregate data service and JS syntax checks.
+- [x] User-run HTTP integration, full test suite and browser verification.
+- [ ] Review original interview PDF if PDF reader dependency becomes available.
+- [ ] Final interview report and presentation.
+
+Phase 8 regression rerun after test-package rename: all 56 original tests passed in 19.039 s (results/phase8_regression_log.txt). Eight new HTTP integration tests subsequently passed in the user environment. PDF re-read pending: pypdf unavailable and installation failed.
+
+Final Phase 8 acceptance (2026-12-06): user-run full suite 64/64 passed in 35.573 s; all eight HTTP integration tests passed, including real A/B/C/D inference, probability validation, missing artifacts, private paths and static assets. Uvicorn startup and dashboard/API docs requests returned HTTP 200 in the user terminal. Agent browser observed populated dashboard, switched external/internal metrics (n=400/726), switched market horizon 3D to 5D (99 valid, 301 censored, 66 events), and clicked Analyze news; all four live result cards rendered positive with matching probabilities. Browser first load was slower (A/B/C/D 5.81/24.32/2.95/2.58 s); warm before interview. User-test first/repeat inference ms A 7.82/6.21, B 55.99/50.87, C 234.92/233.00, D 235.63/229.83. FutureWarning for MiniLM embedding dimension rename is nonfatal; favicon 404 is cosmetic. PDF re-read remains unverified because extraction dependency unavailable. No change to model research artifacts.

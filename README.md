@@ -152,3 +152,35 @@ Price cache and event records remain under ignored results/market/private. Calen
 Phase 7 actual results: user collected all 41 tickers including SPY; each has 25 daily adjusted closes Oct 30-Dec 4, 2026. No missing event endpoints. Valid news 211/142/99 and aggregated ticker-entry-date groups 124/89/66 at 1/3/5D; right censored 189/258/301. 96 nominal tests, 11 unadjusted p<.05, zero Holm-adjusted p<.05. Strongest nominal result D 3D adjusted score Spearman rho=.285632, p=.006661, Holm=.639475. D 3D positive-minus-negative adjusted mean spread 2.3490 percentage points, ticker-cluster bootstrap 95% CI [-.3136,4.7351] pp. Model A negative groups n=2 per horizon; unreliable class comparisons. No causal/predictive claim. Aggregate figures and summary.json generated; local scatter ignored by Git.
 
 Final verification: 56/56 automated tests passed in 11.234 s; four notebook code cells executed with saved outputs, four public aggregate figures and one private scatter generated.
+
+## Phase 8: FinSent — Financial Sentiment Analytics
+
+A local single-server dashboard for the classification and market research pipeline. From the repository root:
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-demo.txt
+.\.venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+# or: powershell -ExecutionPolicy Bypass -File run_demo.ps1
+```
+Open http://127.0.0.1:8000 and /docs (offline interactive API explorer, /openapi.json schema).
+Requires pre-existing trusted A/B/C/D local weights and Phase 1–7 aggregate results; model artifacts and data are not in Git. No retraining, downloads or live finance dependency during demo.
+
+Architecture:
+- frontend/index.html, css/styles.css: responsive five-section dashboard; js/api.js: HTTP client; js/charts.js: bar, diverging chart and table renderers; js/app.js: UI state and filters; api-docs.html and js/docs.js: offline API explorer.
+- backend/main.py: FastAPI app, fixed static mounts; schemas.py: validated prediction request/response; routers/: HTTP coordination; services/model_service.py: lazy CPU model registry and timing; services/results_service.py: aggregate-only projections of saved JSON.
+- src/model_[a-d]/inference.py: unchanged core inference; results/: prior frozen aggregate experiments.
+- tests/demo/test_api.py: integration and security regression checks.
+
+GET /api/health, /api/models, /api/overview, /api/metrics/internal, /api/metrics/external, /api/market/summary.
+POST /api/predict with JSON {"text":"The company raised guidance.","model":"all"} (a/b/c/d/all); response includes named probabilities, label, positive-minus-negative score, load and inference milliseconds, and per-model errors. Invalid requests 422; all requested models failing 503. Probabilities are uncalibrated model outputs. First load includes imports and integrity checks; repeated requests reuse cached models. No input persistence. Bind loopback only.
+
+Testing:
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+Direct service verification: all four models predicted positive for the original record-profit example, repeated without loading. First/repeated inference milliseconds A 2.06/1.77, B 30.22/15.11, C 90.99/98.86, D 94.22/93.48. One illustrative measurement, not a benchmark. Aggregate service reads 726 internal, 400 external, 24 market slices. HTTP/browser verification completed in user environment; see final acceptance below. See docs/demo_guide.md for the walkthrough.
+
+Research interpretation: D internal reference-only (possible training overlap); external ChatGPT labels not human verified. Phase 7: none of 96 tests survived Holm correction; findings exploratory, not predictive.
+
+Phase 8 regression rerun after test-package rename: all 56 original tests passed in 19.039 s (results/phase8_regression_log.txt). Eight new HTTP integration tests subsequently passed in the user environment. PDF re-read pending: pypdf unavailable and installation failed.
+
+Final Phase 8 acceptance (2026-12-06): user-run full suite 64/64 passed in 35.573 s; all eight HTTP integration tests passed, including real A/B/C/D inference, probability validation, missing artifacts, private paths and static assets. Uvicorn startup and dashboard/API docs requests returned HTTP 200 in the user terminal. Agent browser observed populated dashboard, switched external/internal metrics (n=400/726), switched market horizon 3D to 5D (99 valid, 301 censored, 66 events), and clicked Analyze news; all four live result cards rendered positive with matching probabilities. Browser first load was slower (A/B/C/D 5.81/24.32/2.95/2.58 s); warm before interview. User-test first/repeat inference ms A 7.82/6.21, B 55.99/50.87, C 234.92/233.00, D 235.63/229.83. FutureWarning for MiniLM embedding dimension rename is nonfatal; favicon 404 is cosmetic. PDF re-read remains unverified because extraction dependency unavailable. No change to model research artifacts.
