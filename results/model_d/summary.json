@@ -1,0 +1,490 @@
+{
+  "protocol": "Reference Benchmark - Potential Training Data Contamination",
+  "metadata": {
+    "model_id": "ProsusAI/finbert",
+    "revision": "0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031",
+    "files": {
+      "config.json": "f6449ddda85eb726207a40be59c0cd3bd4b142ccb27298d5e45f9ae3396b1abe",
+      "model.safetensors": "e5897858ff819aad7629b96ce521ae5477952d03634ef5dd30ed2d76357a9f00",
+      "README.md": "32d38310f6343e42bb827b47b8342babf6173cfb47f4d28b8b557b4d92f80cb1",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "tokenizer_config.json": "ffc7913f6084b138dad68de5a0c2f0ee25ac983709260901e01f53be5796b9d9",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    }
+  },
+  "split_hashes": {
+    "train.csv": "e73b8f5ecc40be0b25221e1772158bbb950290b6a960bdfdc5ef3165f4e76cd6",
+    "validation.csv": "e208c0d2771cff8c0edd82474531205856d5bf6d3bfb1551d37dede31447274f",
+    "test.csv": "bffa9364e6b95a1182e863b7520e10f8fcbab48f0767f87b94e3b64ce4fb107b",
+    "split_manifest.csv": "5649871b35badfd414ea937639f4b60ee3487b3de6a58600aee0d862ef08d909"
+  },
+  "max_length": 512,
+  "training_cost": "not applicable: no additional training",
+  "test": {
+    "accuracy": 0.8994490358126722,
+    "macro_f1": 0.8929715433967421,
+    "weighted_f1": 0.9002281369392127,
+    "per_class": {
+      "negative": {
+        "precision": 0.822429906542056,
+        "recall": 0.967032967032967,
+        "f1-score": 0.8888888888888888,
+        "support": 91.0
+      },
+      "neutral": {
+        "precision": 0.9545454545454546,
+        "recall": 0.877030162412993,
+        "f1-score": 0.9141475211608222,
+        "support": 431.0
+      },
+      "positive": {
+        "precision": 0.8385650224215246,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.8758782201405152,
+        "support": 204.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        88,
+        3,
+        0
+      ],
+      [
+        17,
+        378,
+        36
+      ],
+      [
+        2,
+        15,
+        187
+      ]
+    ]
+  },
+  "errors": {
+    "count": 73,
+    "mean_error_confidence": 0.7412063422268385,
+    "pairs": [
+      {
+        "actual": "negative",
+        "predicted": "neutral",
+        "count": 3
+      },
+      {
+        "actual": "neutral",
+        "predicted": "negative",
+        "count": 17
+      },
+      {
+        "actual": "neutral",
+        "predicted": "positive",
+        "count": 36
+      },
+      {
+        "actual": "positive",
+        "predicted": "negative",
+        "count": 2
+      },
+      {
+        "actual": "positive",
+        "predicted": "neutral",
+        "count": 15
+      }
+    ]
+  },
+  "historical_fair": {
+    "a": {
+      "test": {
+        "accuracy": 0.7617079889807162,
+        "macro_f1": 0.7293173031729515,
+        "weighted_f1": 0.7614378556089776,
+        "per_class": {
+          "negative": {
+            "precision": 0.7721518987341772,
+            "recall": 0.6703296703296703,
+            "f1-score": 0.7176470588235294,
+            "support": 91.0
+          },
+          "neutral": {
+            "precision": 0.819634703196347,
+            "recall": 0.8329466357308585,
+            "f1-score": 0.8262370540851554,
+            "support": 431.0
+          },
+          "positive": {
+            "precision": 0.6363636363636364,
+            "recall": 0.6519607843137255,
+            "f1-score": 0.6440677966101694,
+            "support": 204.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            61,
+            15,
+            15
+          ],
+          [
+            11,
+            359,
+            61
+          ],
+          [
+            7,
+            64,
+            133
+          ]
+        ]
+      },
+      "latency": {
+        "samples": 726,
+        "median_ms": 0.9581999997863022,
+        "mean_ms": 1.00111790634551,
+        "p95_ms": 1.4280250002229877
+      },
+      "model_bytes": 1207815
+    },
+    "b": {
+      "test": {
+        "accuracy": 0.7341597796143251,
+        "macro_f1": 0.7264857278950583,
+        "weighted_f1": 0.7374888119175308,
+        "per_class": {
+          "negative": {
+            "precision": 0.6666666666666666,
+            "recall": 0.9010989010989011,
+            "f1-score": 0.7663551401869159,
+            "support": 91.0
+          },
+          "neutral": {
+            "precision": 0.845945945945946,
+            "recall": 0.7262180974477959,
+            "f1-score": 0.7815230961298377,
+            "support": 431.0
+          },
+          "positive": {
+            "precision": 0.592274678111588,
+            "recall": 0.6764705882352942,
+            "f1-score": 0.631578947368421,
+            "support": 204.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            82,
+            5,
+            4
+          ],
+          [
+            27,
+            313,
+            91
+          ],
+          [
+            14,
+            52,
+            138
+          ]
+        ]
+      },
+      "latency": {
+        "samples": 726,
+        "median_ms": 15.371200000117824,
+        "mean_ms": 15.996874242415343,
+        "p95_ms": 22.889849999955914
+      },
+      "model_bytes": 91616899
+    },
+    "c": {
+      "test": {
+        "accuracy": 0.8471074380165289,
+        "macro_f1": 0.8419321478673057,
+        "weighted_f1": 0.8479146661460338,
+        "per_class": {
+          "negative": {
+            "precision": 0.8316831683168316,
+            "recall": 0.9230769230769231,
+            "f1-score": 0.875,
+            "support": 91.0
+          },
+          "neutral": {
+            "precision": 0.9,
+            "recall": 0.8561484918793504,
+            "f1-score": 0.8775267538644471,
+            "support": 431.0
+          },
+          "positive": {
+            "precision": 0.7534883720930232,
+            "recall": 0.7941176470588235,
+            "f1-score": 0.7732696897374701,
+            "support": 204.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            84,
+            3,
+            4
+          ],
+          [
+            13,
+            369,
+            49
+          ],
+          [
+            4,
+            38,
+            162
+          ]
+        ]
+      },
+      "latency": {
+        "samples": 726,
+        "median_ms": 104.6934500000134,
+        "mean_ms": 112.51500454544747,
+        "p95_ms": 184.31560000044556
+      },
+      "model_bytes": 438834445,
+      "latency_note": "Historical measurement may be affected by concurrent regression tests."
+    }
+  },
+  "paired_c_d": {
+    "both_correct": 598,
+    "a_only": 17,
+    "b_only": 55,
+    "both_wrong": 56,
+    "mcnemar_exact_p": 8.14003082672391e-06
+  },
+  "agreement": 0.8953168044077136,
+  "confidence_bins": [
+    {
+      "lower": 0.0,
+      "upper": 0.1,
+      "n": 0,
+      "accuracy": null,
+      "mean_confidence": null
+    },
+    {
+      "lower": 0.1,
+      "upper": 0.2,
+      "n": 0,
+      "accuracy": null,
+      "mean_confidence": null
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.30000000000000004,
+      "n": 0,
+      "accuracy": null,
+      "mean_confidence": null
+    },
+    {
+      "lower": 0.30000000000000004,
+      "upper": 0.4,
+      "n": 0,
+      "accuracy": null,
+      "mean_confidence": null
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.5,
+      "n": 1,
+      "accuracy": 0.0,
+      "mean_confidence": 0.49933546781539917
+    },
+    {
+      "lower": 0.5,
+      "upper": 0.6000000000000001,
+      "n": 39,
+      "accuracy": 0.5384615384615384,
+      "mean_confidence": 0.5493466365031707
+    },
+    {
+      "lower": 0.6000000000000001,
+      "upper": 0.7000000000000001,
+      "n": 27,
+      "accuracy": 0.7037037037037037,
+      "mean_confidence": 0.6511322215751365
+    },
+    {
+      "lower": 0.7000000000000001,
+      "upper": 0.8,
+      "n": 64,
+      "accuracy": 0.765625,
+      "mean_confidence": 0.757396818138659
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.9,
+      "n": 154,
+      "accuracy": 0.8636363636363636,
+      "mean_confidence": 0.8612446986235581
+    },
+    {
+      "lower": 0.9,
+      "upper": 1.0,
+      "n": 441,
+      "accuracy": 0.9773242630385488,
+      "mean_confidence": 0.9429176678192589
+    }
+  ],
+  "exploratory_subgroups": {
+    "numeric": {
+      "n": 388,
+      "c_accuracy": 0.884020618556701,
+      "d_accuracy": 0.9278350515463918
+    },
+    "negation": {
+      "n": 15,
+      "c_accuracy": 1.0,
+      "d_accuracy": 0.8666666666666667
+    },
+    "comparison": {
+      "n": 339,
+      "c_accuracy": 0.8377581120943953,
+      "d_accuracy": 0.8997050147492626
+    },
+    "contrast": {
+      "n": 19,
+      "c_accuracy": 0.7894736842105263,
+      "d_accuracy": 0.7894736842105263
+    }
+  },
+  "latency": {
+    "samples": 726,
+    "warmup": 10,
+    "mean_ms": 92.93276859499343,
+    "median_ms": 87.71515000080399,
+    "p95_ms": 136.42582500096978,
+    "throughput_per_sec": 10.760467110993538,
+    "hist_counts": [
+      3,
+      36,
+      83,
+      77,
+      109,
+      82,
+      65,
+      68,
+      39,
+      40,
+      30,
+      27,
+      17,
+      14,
+      18,
+      5,
+      4,
+      5,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "hist_edges": [
+      54.959900000540074,
+      60.80122333381345,
+      66.64254666708682,
+      72.48387000036018,
+      78.32519333363355,
+      84.16651666690692,
+      90.0078400001803,
+      95.84916333345366,
+      101.69048666672703,
+      107.5318100000004,
+      113.37313333327377,
+      119.21445666654714,
+      125.05577999982052,
+      130.89710333309387,
+      136.73842666636725,
+      142.57974999964063,
+      148.42107333291398,
+      154.26239666618736,
+      160.10371999946074,
+      165.9450433327341,
+      171.78636666600747,
+      177.62768999928085,
+      183.4690133325542,
+      189.31033666582758,
+      195.15165999910096,
+      200.9929833323743,
+      206.8343066656477,
+      212.67562999892107,
+      218.51695333219442,
+      224.3582766654678,
+      230.19959999874118
+    ]
+  },
+  "loading_seconds": 4.797011500000735,
+  "parameters": 109484547,
+  "model_config": {
+    "transformers_version": "5.26.0",
+    "architectures": [
+      "BertForSequenceClassification"
+    ],
+    "output_hidden_states": false,
+    "return_dict": true,
+    "dtype": "float32",
+    "chunk_size_feed_forward": 0,
+    "is_encoder_decoder": false,
+    "id2label": {
+      "0": "positive",
+      "1": "negative",
+      "2": "neutral"
+    },
+    "label2id": {
+      "positive": 0,
+      "negative": 1,
+      "neutral": 2
+    },
+    "problem_type": null,
+    "vocab_size": 30522,
+    "hidden_size": 768,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 12,
+    "intermediate_size": 3072,
+    "hidden_act": "gelu",
+    "hidden_dropout_prob": 0.1,
+    "attention_probs_dropout_prob": 0.1,
+    "max_position_embeddings": 512,
+    "type_vocab_size": 2,
+    "initializer_range": 0.02,
+    "layer_norm_eps": 1e-12,
+    "pad_token_id": 0,
+    "use_cache": true,
+    "classifier_dropout": null,
+    "is_decoder": false,
+    "add_cross_attention": false,
+    "bos_token_id": null,
+    "eos_token_id": null,
+    "tie_word_embeddings": true,
+    "_name_or_path": "C:\\Users\\\u9ec3\u7fca\u5cf0\\Desktop\\financial-sentiment-market-analysis\\models\\model_d\\0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031",
+    "gradient_checkpointing": false,
+    "model_type": "bert",
+    "position_embedding_type": "absolute",
+    "output_attentions": false
+  },
+  "model_bytes": 438203128,
+  "environment": {
+    "python": "3.13.2",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.26.0",
+    "threads": 1
+  },
+  "leakage_research": {
+    "paper": "https://arxiv.org/abs/1908.10063",
+    "phrasebank": "https://huggingface.co/datasets/takala/financial_phrasebank",
+    "kaggle": "https://www.kaggle.com/datasets/ankurzing/sentiment-analysis-for-financial-news",
+    "paper_split": "20% test; 20% of remainder validation; 3101 train; some experiments 10-fold CV. Exact checkpoint membership not verified.",
+    "corpus_overlap": "Pending official ZIP; no percentage inferred."
+  }
+}

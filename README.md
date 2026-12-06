@@ -115,3 +115,13 @@ Final verification: 20/20 tests passed (9.953 s), including actual frozen encode
 
 ### Phase 4 actual results
 Epoch 3 selected, Tesla T4, 83.91 s GPU phase; test accuracy 0.8471, macro-F1 0.8419, weighted-F1 0.8479, negative recall 0.9231. CPU single-item median 104.69 ms, P95 184.32 ms (concurrent regression activity may affect timing). Model files 438834445 bytes including metadata. Actual checkpoints verified and stored under ignored models/model_c; returned ZIP under artifacts. 26 tests passed. See results/model_c/summary.json and executed notebook.
+
+## Phase 5 implementation checkpoint (FinBERT snapshot pending)
+- Download on network-enabled PowerShell: ` .\.venv\Scripts\python.exe -m src.model_d.model ` (immutable revision, safetensors only, SHA-256 receipt under ignored models/model_d).
+- Then run ` .\.venv\Scripts\python.exe -m src.model_d.analysis ` and ` .\.venv\Scripts\python.exe -m src.utils.run_notebook notebooks/05_model_d.ipynb `.
+- D is reference-only due to Financial PhraseBank contamination risk. No training; fixed maximum length 512, CPU single thread, 10 warmups, same 726 rows.
+- Optional verified PhraseBank corpus audit: ` .\.venv\Scripts\python.exe -m src.model_d.overlap data/external/Sentences_50Agree.txt --source "original release URL" `. Corpus matches do not prove training membership.
+- Pending actual checkpoint, metrics and integration tests. 29 passed / 5 skipped in initial 34-test suite. See experiment log.
+
+## Phase 5 actual reference evaluation
+Revision 0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031; verified all local file hashes. BERT architecture 109484547 parameters, 438203128 bytes. Test macro-F1 0.892972, accuracy 0.899449, weighted-F1 0.900228, negative recall 0.967033. Reference only, not ranked with A/B/C. CPU median/mean/P95 87.715/92.933/136.426 ms; loading including integrity 4.797 s; 10.760 items/s. 34/34 tests passed after extracting shared data integrity and paired comparison helpers; executed notebook and saved test log. Original PhraseBank ZIP still pending user download; no actual membership claim.

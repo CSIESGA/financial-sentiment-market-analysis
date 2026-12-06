@@ -77,3 +77,13 @@ Final verification: 20/20 tests passed (9.953 s), including actual frozen encode
 - [x] Execute real GPU benchmark and full fine-tuning within budget.
 - [x] Return best checkpoint and executed Colab notebook; verify hashes, evaluate locked test, compare A/B/C, execute local analysis notebook.
 - [ ] User code review and Git commit.
+
+## Phase 5
+- [x] Research ProsusAI checkpoint lineage and contamination risk.
+- [x] Implement secure snapshot downloader, inference, evaluation, overlap audit and tests.
+- [x] Fixed data and A/B/C prediction alignment; 29 passed, 5 skipped.
+- [x] Download real snapshot (user PowerShell).
+- [x] Run real integration tests and reference evaluation, execute notebook with actual metrics (34/34 tests passed).
+- [ ] Obtain verified PhraseBank corpus if available; compute overlap (not training membership).
+- [ ] Review final results before committing.
+- [ ] Phase 6 independent external evaluation design approval (not implemented).

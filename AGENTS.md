@@ -44,3 +44,6 @@
 
 ## Phase 4 decisions (2026-12-06; GPU and test completed)
 - Model C uses BERT full fine-tuning, validation-only checkpoint selection, immutable resolved revision, one candidate, and a benchmark-based wall-clock budget. Primary loss: balanced class-weighted cross-entropy, explicitly approved by user. Test and raw texts stay local; the Colab package contains only train/validation and the fixed manifest.
+
+## Phase 5 decisions (2026-12-06)
+- Model D: ProsusAI/finbert, safetensors only, immutable revision, CPU one thread, fixed max length 512 before evaluation. No extra training or selection. D results are reference-only; public model card confirms Financial PhraseBank training, exact checkpoint membership unknown.

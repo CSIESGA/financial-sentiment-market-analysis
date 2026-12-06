@@ -1,0 +1,76 @@
+test_audit_counts (data.test_data_audit.DataAuditTests.test_audit_counts) ... ok
+test_normalization_preserves_meaning (data.test_data_audit.DataAuditTests.test_normalization_preserves_meaning) ... ok
+test_notebook_outputs (data.test_data_audit.DataAuditTests.test_notebook_outputs) ... ok
+test_raw_integrity (data.test_data_audit.DataAuditTests.test_raw_integrity) ... ok
+test_counts_and_conflicts (data.test_preprocessing.PreprocessingTests.test_counts_and_conflicts) ... ok
+test_no_leakage_and_stratification (data.test_preprocessing.PreprocessingTests.test_no_leakage_and_stratification) ... ok
+test_overlap_rejected (data.test_preprocessing.PreprocessingTests.test_overlap_rejected) ... ok
+test_preservation_and_first_duplicate (data.test_preprocessing.PreprocessingTests.test_preservation_and_first_duplicate) ... ok
+test_reproducibility_and_persisted_outputs (data.test_preprocessing.PreprocessingTests.test_reproducibility_and_persisted_outputs) ... ok
+test_fixed_split (model_a.test_model_a.ModelATests.test_fixed_split) ... ok
+test_real_artifact (model_a.test_model_a.ModelATests.test_real_artifact) ... ok
+test_roundtrip (model_a.test_model_a.ModelATests.test_roundtrip) ... ok
+test_selection_validation_only (model_a.test_model_a.ModelATests.test_selection_validation_only) ... ok
+test_train_only_features (model_a.test_model_a.ModelATests.test_train_only_features) ... ok
+test_cache (model_b.test_model_b.Tests.test_cache) ... ok
+test_fixed_integrity (model_b.test_model_b.Tests.test_fixed_integrity) ... ok
+test_invalid_embeddings (model_b.test_model_b.Tests.test_invalid_embeddings) ... ok
+test_pair_alignment (model_b.test_model_b.Tests.test_pair_alignment) ... ok
+test_real_encoder_and_inference (model_b.test_model_b.Tests.test_real_encoder_and_inference) ... 
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3409.57it/s]
+C:\Users\黃翊峰\Desktop\financial-sentiment-market-analysis\src\model_b\encoder.py:41: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  if self.model.get_sentence_embedding_dimension() != DIM:
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2725.96it/s]
+C:\Users\黃翊峰\Desktop\financial-sentiment-market-analysis\src\model_b\encoder.py:41: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  if self.model.get_sentence_embedding_dimension() != DIM:
+ok
+test_selection_and_reload (model_b.test_model_b.Tests.test_selection_and_reload) ... ok
+test_alignment (model_c.test_model_c.TestC.test_alignment) ... ok
+test_integrity (model_c.test_model_c.TestC.test_integrity) ... ok
+test_mapping (model_c.test_model_c.TestC.test_mapping) ... ok
+test_model (model_c.test_model_c.TestC.test_model) ... 
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 309.25it/s]
+
+Loading weights:   0%|          | 0/25 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 25/25 [00:00<00:00, 10368.59it/s]
+ok
+test_real_checkpoint (model_c.test_model_c.TestC.test_real_checkpoint) ... 
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  15%|█▍        | 30/201 [00:00<00:00, 292.92it/s]
+Loading weights:  33%|███▎      | 66/201 [00:00<00:00, 324.19it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 669.35it/s]
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  18%|█▊        | 36/201 [00:00<00:00, 356.14it/s]
+Loading weights:  36%|███▌      | 72/201 [00:00<00:00, 341.10it/s]
+Loading weights:  53%|█████▎    | 107/201 [00:00<00:00, 315.50it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 600.47it/s]
+ok
+test_selection (model_c.test_model_c.TestC.test_selection) ... ok
+test_alignment (model_d.test_model_d.TestMapping.test_alignment) ... ok
+test_bad_mapping (model_d.test_model_d.TestMapping.test_bad_mapping) ... ok
+test_mapping (model_d.test_model_d.TestMapping.test_mapping) ... ok
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  17%|█▋        | 34/201 [00:00<00:00, 315.71it/s]
+Loading weights:  39%|███▉      | 78/201 [00:00<00:00, 371.07it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 775.40it/s]
+test_batch_padding_probabilities (model_d.test_model_d.TestRealFinBERT.test_batch_padding_probabilities) ... ok
+test_invalid (model_d.test_model_d.TestRealFinBERT.test_invalid) ... ok
+test_loading_mapping (model_d.test_model_d.TestRealFinBERT.test_loading_mapping) ... ok
+test_no_update (model_d.test_model_d.TestRealFinBERT.test_no_update) ... ok
+test_reload (model_d.test_model_d.TestRealFinBERT.test_reload) ... 
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:  18%|█▊        | 36/201 [00:00<00:00, 351.62it/s]
+Loading weights:  36%|███▌      | 72/201 [00:00<00:00, 277.99it/s]
+Loading weights: 100%|██████████| 201/201 [00:00<00:00, 712.01it/s]
+ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 7.709s
+
+OK
