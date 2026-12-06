@@ -1,0 +1,5 @@
+# Optional standard notebook tooling (installation currently blocked by network).
+-r requirements.txt
+jupyterlab
+nbformat
+nbclient

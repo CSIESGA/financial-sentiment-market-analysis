@@ -1,0 +1,24 @@
+{
+  "rows": 4846,
+  "sha256": "cadf7575d2cee573f77d7293337d0bc989c67ab976753f70322d0fae5e8b507d",
+  "class_counts": {
+    "neutral": 2879,
+    "positive": 1363,
+    "negative": 604
+  },
+  "blank": 0,
+  "exact_duplicate_rows_extra": 6,
+  "exact_text_extra": 8,
+  "normalized_groups": 4838,
+  "normalized_duplicate_groups": 8,
+  "normalized_extra_rows": 8,
+  "conflict_groups": 2,
+  "conflict_rows": 4,
+  "token_quantiles": {
+    "0.5": 23.0,
+    "0.9": 40.0,
+    "0.95": 46.0,
+    "0.99": 54.0,
+    "1.0": 119.0
+  }
+}

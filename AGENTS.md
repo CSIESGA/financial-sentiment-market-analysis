@@ -27,3 +27,8 @@
 4. 提供建議 Git commit message（例如 feat(data): add reproducible preprocessing pipeline），後續由使用者親自執行 git add、commit、push；AI 僅提供相應指令，不自行執行，除非使用者另行明確要求。
 
 專案版本控制採 main 分支；資料、面試 PDF、模型權重及憑證不得提交。
+
+## Phase 1 decisions (2026-12-06)
+- Use native Windows and PowerShell with a project `.venv` for local development; WSL is not required. Colab GPU remains the option for Model C/E.
+- Minimal cleaning: normalize whitespace only in model input; preserve case, punctuation, numbers and negation. Group by NFC, whitespace and casefold for duplicate detection. Keep earliest same-label duplicate; exclude every row of conflicting groups.
+- Fixed stratified 70/15/15 split, seed 42; retain row IDs and manifest.

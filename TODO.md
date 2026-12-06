@@ -9,14 +9,14 @@
 - [x] 建立四份開發與研究文件。
 
 ## 下一個 Session：Data Preprocessing & EDA
-- [ ] 閱讀四份文件及題目 PDF，檢查資料與環境，建立可重現依賴。
-- [ ] 建立 notebooks/01_eda.ipynb，完整撰寫及執行，保存輸出。
-- [ ] 檢查 encoding、欄位、缺漏、類別分布、重複文字與標籤衝突。
-- [ ] 分析各類文本長度、詞頻、bigram、token 長度；說明方法、限制及圖表。
-- [ ] 根據 EDA 確定清理規則，保留否定詞、金融符號與數字；記錄清理前後統計。
-- [ ] 建立可重用 preprocessing 程式與固定 train/val/test；暫定 70/15/15、seed 42，避免重複文本跨集合。
-- [ ] 保存 CSV、穩定 row ID、split manifest 與統計；驗證比例、交集、標籤、可重現性。
-- [ ] 更新四份 md，提供架構解說、實際結果與 commit message 建議。
+- [x] 閱讀四份文件及題目 PDF，檢查資料與環境，建立可重現依賴。
+- [x] 建立 notebooks/01_eda.ipynb，完整撰寫及執行，保存輸出。
+- [x] 檢查 encoding、欄位、缺漏、類別分布、重複文字與標籤衝突。
+- [x] 分析各類文本長度、詞頻、bigram、token 長度；說明方法、限制及圖表。
+- [x] 根據 EDA 確定清理規則，保留否定詞、金融符號與數字；記錄清理前後統計。
+- [x] 建立可重用 preprocessing 程式與固定 train/val/test；暫定 70/15/15、seed 42，避免重複文本跨集合。
+- [x] 保存 CSV、穩定 row ID、split manifest 與統計；驗證比例、交集、標籤、可重現性。
+- [x] 更新四份 md，提供架構解說、實際結果與 commit message 建議。
 
 ## 後續階段
 - [ ] Model A：majority baseline、TF-IDF + LR、validation 調參。
@@ -37,3 +37,17 @@
 - 本次檔案檢查時 CSV 被其他程序占用，未重新驗證 SHA-256；新階段先確認可讀性。
 
 
+
+## Phase 1A checkpoint (2026-12-06)
+- [x] Project docs, PDF and environment reviewed; dependencies recorded and virtual environment created (WSL and isolated package installation blocked).
+- [x] EDA notebook executed and outputs saved; encoding, labels, length, unigram/bigram and duplicates audited.
+- [x] Raw integrity and four EDA tests passed; README and experiment log synchronized; AGENTS unchanged.
+- [x] Confirm conflict/duplicate handling and stratified split policy with user, then implement and validate pipeline.
+- [ ] Verify true model subword lengths on train only in model phase; investigate near-duplicate leakage separately if necessary.
+
+## Phase 1B complete (2026-12-06)
+- [x] Windows + venv selected; minimal cleaning and fixed split approved.
+- [x] Preprocessing pipeline, CSV splits, full manifest and aggregate summary generated.
+- [x] Nine tests passed; raw integrity and reproducibility verified.
+- [x] All four Markdown documents synchronized.
+- [ ] Next session: Model A baseline and validation tuning; keep test untouched.

@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "target_ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "raw_sha256": "cadf7575d2cee573f77d7293337d0bc989c67ab976753f70322d0fae5e8b507d",
+  "raw_rows": 4846,
+  "status_counts": {
+    "retained": 4836,
+    "duplicate": 6,
+    "label_conflict": 4
+  },
+  "raw_class_counts": {
+    "neutral": 2879,
+    "positive": 1363,
+    "negative": 604
+  },
+  "splits": {
+    "train": {
+      "rows": 3385,
+      "class_counts": {
+        "neutral": 2009,
+        "positive": 953,
+        "negative": 423
+      }
+    },
+    "validation": {
+      "rows": 725,
+      "class_counts": {
+        "neutral": 431,
+        "positive": 204,
+        "negative": 90
+      }
+    },
+    "test": {
+      "rows": 726,
+      "class_counts": {
+        "neutral": 431,
+        "positive": 204,
+        "negative": 91
+      }
+    }
+  },
+  "output_sha256": {
+    "train.csv": "e73b8f5ecc40be0b25221e1772158bbb950290b6a960bdfdc5ef3165f4e76cd6",
+    "validation.csv": "e208c0d2771cff8c0edd82474531205856d5bf6d3bfb1551d37dede31447274f",
+    "test.csv": "bffa9364e6b95a1182e863b7520e10f8fcbab48f0767f87b94e3b64ce4fb107b",
+    "split_manifest.csv": "5649871b35badfd414ea937639f4b60ee3487b3de6a58600aee0d862ef08d909"
+  }
+}

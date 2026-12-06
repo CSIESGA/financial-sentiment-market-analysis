@@ -142,3 +142,22 @@ Commit message: chore: initialize project repository
 ## 2026-12-06｜階段 5 補充：GitHub 同步驗證完成
 
 使用者於 WSL 沿用既有 ED25519 SSH key，通過 GitHub CSIESGA 帳號驗證，將 origin 改為 SSH，執行 git push -u origin main 成功。git status 顯示 working tree clean，main 追蹤 origin/main；git rev-parse HEAD 與 git ls-remote origin refs/heads/main 均回傳 199d18b8b2df963db1af2e1a1990db675dd041cf。後續 Git 操作由使用者執行，AI 提供指令。原始資料未更動。
+
+## 2026-12-06 Phase 1A — executed EDA
+
+- Reviewed all four project documents and all three PDF pages (last page blank). Scope remains three-way classification and subsequent market analysis.
+- Environment: Windows Python 3.13.2, pandas 2.2.3, sklearn 1.6.1; WSL/E_ACCESSDENIED. Created `.venv` with system packages; pip installation failed DNS. Executed actual notebook cells with IPython fallback, captured figures; disabled IPython history after initial readonly SQLite warning and reran successfully.
+- Raw CSV SHA-256 unchanged (`cadf7575d2cee573f77d7293337d0bc989c67ab976753f70322d0fae5e8b507d`), UTF-8 fails, cp1252 succeeds, all rows have two fields. No blanks/missing/unknown labels.
+- Counts: neutral 2879 (59.41%), positive 1363 (28.13%), negative 604 (12.46%). Median lexical token lengths: 22/25/23 respectively; overall median 23, p95 46, maximum 119. These are NOT BERT subword tokens.
+- Financial terms include EUR (1414), net sales (246 bigrams); operating profit occurs for both negative (58) and positive (101), so context matters. No learned vocabulary used for model fitting.
+- Exact same-label duplicates: 6 extra records. Exact text duplicates: 8 extra records. NFC/whitespace/casefold groups: 4838, 8 repeated groups, 2 label conflicts (IDs 79/80 and 789/790, neutral vs positive).
+- Proposed (awaiting user decision): retain first same-label duplicate, exclude both conflicting groups, preserve financial language, stratify 70/15/15 seed 42; expected clean count 4836. No processed data/split produced yet. Near-duplicate paraphrases not established by exact normalization.
+- Executed `.venv/Scripts/python.exe src/run_notebook.py notebooks/01_eda.ipynb` and `.venv/Scripts/python.exe -m unittest discover -s tests -v`; four tests passed. Seven plots saved in notebook. No Git staging/commit/push.
+
+## 2026-12-06 Phase 1B — approved preprocessing and split
+
+User approved Windows native development with `.venv` (WSL not required), minimal text cleaning, earliest same-label duplicate retained, all four conflicting rows excluded, stratified 70/15/15 seed 42. Model input retains case, punctuation, financial numbers and negation; normalized group hash is for leakage checks only.
+
+Executed `python -m src.preprocessing` using `.venv`. Removed 6 duplicates and 4 conflicts; retained 4836 (positive 1361, neutral 2871, negative 604). Train 3385 (953/2009/423), validation 725 (204/431/90), test 726 (204/431/91), in positive/neutral/negative order. No normalized group or row ID overlap; raw SHA-256 unchanged. CSV output hashes and seed recorded in results/preprocessing_summary.json. Full source-row audit in ignored split_manifest.csv.
+
+Executed `python -m unittest discover -s tests -v`: 9 tests passed, including byte-identical regeneration, preservation, class ratio, conflict removal and deliberate overlap rejection. Near-duplicate paraphrases not ruled out; no model fitted. No Git add/commit/push executed.

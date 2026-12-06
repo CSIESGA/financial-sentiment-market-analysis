@@ -62,3 +62,30 @@ requirements.txt   # 環境依賴
 ## Git 與 GitHub
 
 本機 Git 已初始化，採 main 分支。遠端：git@github.com:CSIESGA/financial-sentiment-market-analysis.git。2026-12-06 使用者於 WSL 完成首次 push，並驗證本機及遠端 main 的 commit hash 一致。後續由使用者執行 Git add、commit、push，AI 提供指令及建議 commit message。資料集、面試 PDF、模型權重和憑證不納入版本控制。
+
+## Phase 1A: EDA (executed)
+
+- Windows Python 3.13.2; `.venv` created with `--system-site-packages` because network DNS prevents pip downloads. WSL access denied in agent environment. Dependencies in `requirements.txt` reflect versions actually exercised; optional notebook tools in `requirements-notebook.txt` are not installed here.
+- From repository root in PowerShell:
+
+```powershell
+python -m venv --system-site-packages .venv
+.\.venv\Scripts\python.exe src/run_notebook.py notebooks/01_eda.ipynb
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+- On a network-enabled environment, use an isolated venv and `python -m pip install -r requirements-notebook.txt`, then run `jupyter lab` or `jupyter nbconvert --execute --to notebook --inplace notebooks/01_eda.ipynb`.
+- Notebook has five executed code cells and seven figures. `src/data_utils.py` handles strict CSV reading, stable IDs and conservative text grouping; `results/eda_summary.json` contains aggregate audit results only.
+- 4,846 rows; 6 extra exact same-label records; 2 conflicting text groups (4 rows); no blank or missing values. Raw SHA-256 unchanged. Four audit tests passed.
+- Preprocessing policy approved and implemented in Phase 1B below. No training performed.
+
+## Phase 1B: preprocessing complete
+
+Native Windows + PowerShell + `.venv` is the selected local environment (no WSL required). Colab remains the GPU option. Existing venv uses system packages due to network restrictions.
+
+```powershell
+.\.venv\Scripts\python.exe -m src.preprocessing
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+`src/preprocessing.py` applies minimal whitespace cleaning, removes 6 duplicate rows and excludes 4 conflicting rows. Fixed stratified split seed 42: train 3385, validation 725, test 726. `data/processed/` contains three UTF-8 CSVs and `split_manifest.csv` (all 4846 source rows with status and split). All data files remain ignored by Git. `results/preprocessing_summary.json` contains aggregate counts and output SHA-256 hashes. Nine tests passed, including deterministic regeneration, class proportions and normalized text disjointness. Near-duplicate paraphrases are not ruled out. Next: Model A.
