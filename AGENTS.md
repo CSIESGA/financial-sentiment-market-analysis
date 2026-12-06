@@ -24,6 +24,6 @@
 1. 檢查與執行相關測試，記錄指令、結果、限制與產物。
 2. 自動檢查並同步四份 Markdown：AGENTS.md（規範）、README.md（現況及操作）、experiment_log.md（追加實驗紀錄）、TODO.md（完成與下一步）。AGENTS.md 規範沒有變化時不作無意義修改。
 3. 最終說明已完成內容、架構與關鍵程式碼、驗證結果、待解決問題及下一步。
-4. 提供建議 Git commit message（例如 feat(data): add reproducible preprocessing pipeline），不自動 commit/push，除非使用者明確要求。
+4. 提供建議 Git commit message（例如 feat(data): add reproducible preprocessing pipeline），後續由使用者親自執行 git add、commit、push；AI 僅提供相應指令，不自行執行，除非使用者另行明確要求。
 
 專案版本控制採 main 分支；資料、面試 PDF、模型權重及憑證不得提交。

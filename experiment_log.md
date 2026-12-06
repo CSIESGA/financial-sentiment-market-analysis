@@ -138,3 +138,7 @@ API 回傳模型名稱、預測類別、以標籤為鍵的三類機率；前端�
 WSL 存取遭拒（Wsl/E_ACCESSDENIED），改用 Windows Git 2.49.0，執行 git init -b main。建立 .gitignore 排除資料、面試 PDF、環境、模型與憑證。遠端同步須以實際 push 結果為準。本階段未更動原始資料或執行模型實驗。
 
 Commit message: chore: initialize project repository
+
+## 2026-12-06｜階段 5 補充：GitHub 同步驗證完成
+
+使用者於 WSL 沿用既有 ED25519 SSH key，通過 GitHub CSIESGA 帳號驗證，將 origin 改為 SSH，執行 git push -u origin main 成功。git status 顯示 working tree clean，main 追蹤 origin/main；git rev-parse HEAD 與 git ls-remote origin refs/heads/main 均回傳 199d18b8b2df963db1af2e1a1990db675dd041cf。後續 Git 操作由使用者執行，AI 提供指令。原始資料未更動。

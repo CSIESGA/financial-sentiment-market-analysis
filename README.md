@@ -61,4 +61,4 @@ requirements.txt   # 環境依賴
 
 ## Git 與 GitHub
 
-本機 Git 已初始化，採 main 分支。遠端：https://github.com/CSIESGA/financial-sentiment-market-analysis.git 。同步狀態以實際 push 與雜湊驗證為準。資料集、面試 PDF、模型權重和憑證不納入版本控制。
+本機 Git 已初始化，採 main 分支。遠端：git@github.com:CSIESGA/financial-sentiment-market-analysis.git。2026-12-06 使用者於 WSL 完成首次 push，並驗證本機及遠端 main 的 commit hash 一致。後續由使用者執行 Git add、commit、push，AI 提供指令及建議 commit message。資料集、面試 PDF、模型權重和憑證不納入版本控制。
