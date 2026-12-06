@@ -1,0 +1,29 @@
+# AGENTS.md — financial-sentiment-market-analysis
+
+## 開發目的與合作方式
+- 本專案為 fiisual Data Scientist Intern 第二輪面試研究，以金融新聞三分類及市場表現分析為目標。
+- 採用完整實作模式：AI 負責大部分程式撰寫、執行、測試、除錯及文件維護；使用者主要練習架構分析、研究設計、結果解讀及 code review。
+- 每個 Session 聚焦一個開發階段。開始前閱讀本文件、README.md、experiment_log.md、TODO.md，以及相關原始碼與題目 PDF。
+- 開始實作前簡述資料流、模組責任、設計取捨與驗收標準；例行可逆決策由 AI 執行，重大研究方向變更先討論。
+- 程式碼使用清楚的英文命名、適量繁體中文註解；重要函式描述輸入、輸出、用途、假設及特殊情況。解釋「為什麼」而非逐行翻譯語法。
+- 優先完整可執行的實作，不只提供片段或操作指令。Notebook 必須實際執行並儲存輸出；若環境限制則說明未完成部分，不捏造結果。
+- 不自行更改原始資料、刪除歷史實驗或提交/推送 Git；每個完成版本提供英文 Conventional Commit 建議及摘要。
+
+## 研究與工程規範
+- 原始資料在 data/raw/，唯讀使用；清理與切分輸出至 data/processed/。
+- 先 EDA 再確定清理及切分策略。保留金融數字、否定詞與語意；檢查重複及標籤衝突，防止跨切分洩漏。
+- A/B/C 共用固定 train/validation/test；暫定 70/15/15、seed 42，切分後驗證類別比例與文字群組不重疊。
+- TF-IDF、超參數及任何資料驅動轉換只用適當訓練資料；validation 選模，test 不參與調參。
+- Macro-F1 為主指標，另報 accuracy、各類 precision/recall/F1、confusion matrix、錯誤案例及成本。
+- D 是現成 FinBERT，不重新訓練；Kaggle 可能與其訓練資料重疊，不作公平排名依據。外部共同標註集比較 A/B/C/D。
+- 採 Python、scikit-learn、PyTorch、Hugging Face；A 優先 CPU，C 採Colab GPU。前端 HTML/CSS/JavaScript，後端 FastAPI，支援本機 demo。
+- 將可重用邏輯放 src/，notebooks/ 用於分析與展示；避免硬編碼絕對路徑、密鑰與未驗證套件版本。
+- 市場研究必須區分新聞發布時點與後續報酬，避免 look-ahead bias；相關性不等於因果或保證預測能力。
+
+## 每次版本交付
+1. 檢查與執行相關測試，記錄指令、結果、限制與產物。
+2. 自動檢查並同步四份 Markdown：AGENTS.md（規範）、README.md（現況及操作）、experiment_log.md（追加實驗紀錄）、TODO.md（完成與下一步）。AGENTS.md 規範沒有變化時不作無意義修改。
+3. 最終說明已完成內容、架構與關鍵程式碼、驗證結果、待解決問題及下一步。
+4. 提供建議 Git commit message（例如 feat(data): add reproducible preprocessing pipeline），不自動 commit/push，除非使用者明確要求。
+
+專案版本控制採 main 分支；資料、面試 PDF、模型權重及憑證不得提交。

@@ -1,0 +1,64 @@
+# financial-sentiment-market-analysis
+
+fiisual Data Scientist Intern 第二輪面試研究專案。目標：訓練並比較金融新聞情緒分類模型，再研究近期新聞情緒與後續市場表現的關係，最後提供本地互動式 demo。
+
+## 模型設計
+
+| Model | 架構 | 訓練方式 |
+|---|---|---|
+| A | TF-IDF + Logistic Regression | CPU 訓練 |
+| B | sentence-transformers/all-MiniLM-L6-v2 + LR | Frozen encoder + 訓練 LR |
+| C | google-bert/bert-base-uncased | 三分類 full fine-tuning |
+| D | ProsusAI/finbert | 現成三分類推論，不訓練 |
+| E（選配） | yiyanghkust/finbert-pretrain | 金融領域 encoder fine-tuning |
+
+主要問題：A/B 比較詞頻與語意特徵；B/C 比較固定 embedding 與端到端訓練（不同 checkpoint，無法單獨歸因於微調）；A/B/C/D 在獨立外部標註集比較泛化。D 在 Kaggle 的結果僅供參考，因可能有資料重疊。
+
+## 專案架構
+
+目前實際存在：
+
+```text
+data/raw/all-data.csv
+Data Scientist Intern 2nd Round 1.pdf
+AGENTS.md
+README.md
+experiment_log.md
+TODO.md
+```
+
+規劃新增（尚未實作）：
+
+```text
+data/processed/     # 清理與固定切分
+notebooks/         # EDA、模型與市場分析
+src/               # 可重用資料處理、訓練、評估、推論
+models/            # 模型產物與 tokenizer
+results/           # 指標、圖表及預測結果
+backend/           # FastAPI
+frontend/          # HTML/CSS/JavaScript
+tests/             # 驗證流程
+requirements.txt   # 環境依賴
+```
+
+資料流：CSV → EDA → 清理與固定切分 → A/B/C/D 比較 → Yahoo Finance 外部評估與市場分析 → FastAPI JSON API → 本地前端。
+
+## 資料與評估
+
+原始 CSV 無 header，欄位為 sentiment、text，前次檢查以 cp1252 讀取，4,846 筆（positive 1,363、neutral 2,879、negative 604）。完整 EDA 尚未執行。三分類主要指標為 macro-F1；另提供 accuracy、各類指標、混淆矩陣、錯誤分析及推論成本。
+
+## 執行與環境
+
+規劃使用 Python 3.11 虛擬環境（實際版本待新 Session 驗證）、pandas、NumPy、Jupyter、Matplotlib、Seaborn、scikit-learn、PyTorch、Transformers、Sentence Transformers、FastAPI。
+
+目前尚無可執行訓練程式、Notebook、固定依賴或 API，下一階段先確認可用 Python 環境並建立 EDA Notebook，不將規劃誤稱為已完成。
+
+最終 demo 規劃由 FastAPI 提供本地網頁及預測 API，使用已下載的模型和資料快照，避免展示時依賴網路。
+
+## 開發方式
+
+採完整實作、分階段 Session。詳細規範見 AGENTS.md，歷史決策與結果見 experiment_log.md，當前進度見 TODO.md。每版提供建議 commit message 並同步四份文件。
+
+## Git 與 GitHub
+
+本機 Git 已初始化，採 main 分支。遠端：https://github.com/CSIESGA/financial-sentiment-market-analysis.git 。同步狀態以實際 push 與雜湊驗證為準。資料集、面試 PDF、模型權重和憑證不納入版本控制。

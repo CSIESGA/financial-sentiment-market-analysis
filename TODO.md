@@ -1,0 +1,39 @@
+# TODO — financial-sentiment-market-analysis
+
+## 已完成
+- [x] 初始化 Git 與排除規則。
+- [x] 確認題目與研究方向。
+- [x] 選定 Model A/B/C，自行訓練；D 現成 FinBERT；E 選配。
+- [x] 決定 FastAPI + HTML/CSS/JavaScript 本機 demo。
+- [x] 原始資料整理至 data/raw/all-data.csv，前次完成初步品質檢查。
+- [x] 建立四份開發與研究文件。
+
+## 下一個 Session：Data Preprocessing & EDA
+- [ ] 閱讀四份文件及題目 PDF，檢查資料與環境，建立可重現依賴。
+- [ ] 建立 notebooks/01_eda.ipynb，完整撰寫及執行，保存輸出。
+- [ ] 檢查 encoding、欄位、缺漏、類別分布、重複文字與標籤衝突。
+- [ ] 分析各類文本長度、詞頻、bigram、token 長度；說明方法、限制及圖表。
+- [ ] 根據 EDA 確定清理規則，保留否定詞、金融符號與數字；記錄清理前後統計。
+- [ ] 建立可重用 preprocessing 程式與固定 train/val/test；暫定 70/15/15、seed 42，避免重複文本跨集合。
+- [ ] 保存 CSV、穩定 row ID、split manifest 與統計；驗證比例、交集、標籤、可重現性。
+- [ ] 更新四份 md，提供架構解說、實際結果與 commit message 建議。
+
+## 後續階段
+- [ ] Model A：majority baseline、TF-IDF + LR、validation 調參。
+- [ ] Model B：Frozen SBERT/MiniLM + LR。
+- [ ] Model C：BERT fine-tuning。
+- [ ] Model D：現成 FinBERT 推論與標籤對齊。
+- [ ] 模型整合評估、錯誤分析及獨立 Yahoo Finance 標註集評估。
+- [ ] 確定市場標的與新聞可取得性、時間窗口及報酬分析。
+- [ ] FastAPI API 與本機 HTML/CSS/JS 前端、測試、離線 demo。
+- [ ] 選配 Model E：FinBERT pretrain fine-tuning。
+- [ ] 最終 PDF 報告與面試準備。
+
+## 未決事項
+- Python 版本、GPU 資源、套件版本待確認。
+- 清理、分層及群組切分方式待完整 EDA 決定。
+- 市場標的尚未確認，D 可能存在資料重疊。
+- Git 已初始化（main）；遠端同步待驗證。
+- 本次檔案檢查時 CSV 被其他程序占用，未重新驗證 SHA-256；新階段先確認可讀性。
+
+
